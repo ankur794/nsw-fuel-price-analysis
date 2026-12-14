@@ -25,7 +25,7 @@ An automated collector pulls live prices from every NSW station on a schedule an
 
 Collection runs unattended every few hours, so the dataset keeps growing.
 
-**Data:** NSW Government FuelCheck API, 3,312 stations, 10 fuel types, 571,368 timestamped records and counting.
+**Data:** NSW Government FuelCheck API, 3,284 stations, 10 fuel types, 192,479 unique price-change records and counting.
 
 ---
 
@@ -41,15 +41,34 @@ Regular unleaded swings around **27 c/L** from the bottom of the cycle to the pe
 
 ---
 
-## Data quality
+## Data collection
 
-Every figure above is measured on cleaned data, not the raw feed straight off the API. From 571,368 total price observations collected across 27 days:
+Collection runs automatically via GitHub Actions every 3 hours (`cron: '0 */3 * * *'`), no laptop required.
 
-- **48,683 records** were null or zero-priced and excluded, most likely stations reporting temporary outages or gaps in the upstream feed rather than collection errors
-- **4,452 records** referenced a station code with no matching entry in the stations table, and were excluded from station-level and suburb-level analysis, though they remain in the raw log
-- The remaining data covers **3,312 stations across 10 fuel types**, and is what sits behind every chart and query in this project
+**Collection window:**
+- **Start:** 23 Jul 2026 (first API collection via Mac cron)
+- **Last Mac run:** 11 Oct 2026 11:54 AEST (Mac cron stopped when GitHub Actions billing was fixed)
+- **Gap:** 11 Oct 2026 to 14 Dec 2026 — no data collected during this period
+- **GitHub Actions restart:** 14 Dec 2026 (this commit)
 
-Filtering this out before analysis wasn't optional. A price of zero, or a station nobody can identify, would have quietly dragged every average down if it had slipped through.
+**Gap handling:** No historical data was fabricated. The NSW Open Data portal publishes monthly historical fuel price files (https://data.nsw.gov.au/data/dataset/fuel-check), but its CKAN API was unreachable when this was written. `backfill.py` will automatically download and merge those files if they become accessible — run `python backfill.py` to retry.
+
+**Storage design:** Data is stored as deduplicated monthly compressed files in `data/prices/YYYY-MM.csv.gz`. Each file contains only price-*change* events — a row is written the first time a station reports a new (stationcode, fueltype, lastupdated) combination. Unchanged prices are not re-saved on every collection run.
+
+| File | Rows | Size |
+|------|------|------|
+| data/prices/2026-07.csv.gz | 52,063 | 312 KB |
+| data/prices/2026-08.csv.gz | 81,937 | 500 KB |
+| data/prices/2026-09.csv.gz | 43,828 | 283 KB |
+| data/prices/2026-10.csv.gz | 14,651 | 100 KB |
+
+The original `fuel_prices_history.csv` contained 708,180 rows; 72.8% were exact duplicates of an earlier snapshot. After deduplication, the same information compresses to ~1.2 MB total.
+
+Each row has a `source` column (`"api"` for live-collected data, `"historical"` for any data backfilled from the open data portal).
+
+`fuel.db` is not committed to the repository. Build it locally with `python build_db.py` before running `analysis.sql`, `backtest.py`, or `alert.py`.
+
+**Note on GitHub Actions scheduling:** GitHub disables scheduled workflows on public repositories after 60 days of repository inactivity. Because the data collection workflow commits new files on every successful run, those commits count as repository activity and keep the workflow alive automatically.
 
 ---
 
@@ -109,9 +128,9 @@ Thresholds and lookback window are configurable at the top of the script. Creden
 
 ## How it works
 
-`collect_prices.py` authenticates with the FuelCheck OAuth endpoint, pulls current prices and station details for every station, and appends each snapshot to the price history with a timestamp, scheduled through cron. The notebook cleans the data, builds the charts, and fits the forecasts. `backtest.py` runs the walk-forward backtest behind the forecasting results above. `analysis.sql` reproduces the core findings directly in SQL against a SQLite database built from the same collected data. `alert.py` handles the daily trough check and email notification, also on cron. The dashboard reads the same underlying data and serves it interactively. API keys and email credentials are kept out of the code in a local `.env` file.
+`collect_prices.py` authenticates with the FuelCheck OAuth endpoint, pulls current prices and station details for every station, writes only new price-change events to `data/prices/YYYY-MM.csv.gz`, and runs automatically via GitHub Actions every 3 hours. The notebook cleans the data, builds the charts, and fits the forecasts. `backtest.py` runs the walk-forward backtest behind the forecasting results above. `build_db.py` rebuilds `fuel.db` from the monthly files; `analysis.sql` then runs against that database. `alert.py` handles the daily trough check and email notification. The dashboard reads directly from `data/prices/` and serves it interactively. `backfill.py` can download historical files from the NSW Open Data portal to fill any collection gaps. API keys and email credentials are kept out of the code in a local `.env` file.
 
-**Built with:** Python, pandas, NumPy, matplotlib, Prophet, Streamlit, Plotly, SQL (SQLite), Tableau, cron
+**Built with:** Python, pandas, NumPy, matplotlib, Prophet, Streamlit, Plotly, SQL (SQLite), Tableau, GitHub Actions
 
 ---
 
@@ -130,11 +149,13 @@ Thresholds and lookback window are configurable at the top of the script. Creden
    ```
    pip install requests pandas numpy matplotlib prophet streamlit plotly python-dotenv
    ```
-4. `python collect_prices.py` to collect data, or schedule it with cron.
-5. `streamlit run dashboard.py` to launch the app.
-6. `python backtest.py` to reproduce the backtest results.
-7. `sqlite3 fuel.db < analysis.sql` to run the SQL analysis directly.
-8. `python alert.py` to check the cycle manually, or schedule it daily with cron.
+4. `python collect_prices.py` to collect data (runs automatically via GitHub Actions, but you can run it manually too).
+5. `python build_db.py` to build `fuel.db` locally (needed for `analysis.sql`, `backtest.py`, and `alert.py`).
+6. `streamlit run dashboard.py` to launch the app (reads from `data/prices/` directly — no DB needed).
+7. `python backtest.py` to reproduce the backtest results.
+8. `sqlite3 fuel.db < analysis.sql` to run the SQL analysis directly.
+9. `python alert.py` to check the cycle manually, or schedule it daily.
+10. `python backfill.py` to attempt downloading historical data for any collection gaps.
 
 ---
 

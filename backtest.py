@@ -8,36 +8,39 @@ every possible N. This proves the model works consistently, not just on
 the one test window it happened to be validated against originally.
 
 Run: python backtest.py
-Needs: fuel.db in the same folder (from the SQLite work you already did)
+Reads from: data/prices/*.csv.gz
 """
 
-import sqlite3
+import glob
+import os
 import pandas as pd
 import numpy as np
 
-DB_PATH = "fuel.db"
+DATA_DIR = "data/prices"
 FUEL_TYPE = "E10"
 MIN_HISTORY_DAYS = 7       # need at least a week of history before forecasting
 FORECAST_HORIZON = 7        # forecast 7 days ahead each time
 
 def load_daily_avg(fueltype: str) -> pd.DataFrame:
-    con = sqlite3.connect(DB_PATH)
-    df = pd.read_sql_query(
-        """
-        SELECT DATE(pull_time) AS day, AVG(CAST(price AS REAL)) AS price
-        FROM prices
-        WHERE fueltype = ?
-          AND price IS NOT NULL
-          AND CAST(price AS REAL) > 0
-        GROUP BY DATE(pull_time)
-        ORDER BY day
-        """,
-        con, params=(fueltype,)
+    files = sorted(glob.glob(os.path.join(DATA_DIR, "*.csv.gz")))
+    if not files:
+        raise FileNotFoundError(f"No price files found in {DATA_DIR}/")
+    df = pd.concat(
+        [pd.read_csv(f, compression="gzip") for f in files],
+        ignore_index=True,
     )
-    con.close()
-    df["day"] = pd.to_datetime(df["day"])
-    df = df.reset_index(drop=True)
-    return df
+    df["lastupdated"] = pd.to_datetime(df["lastupdated"], format="%d/%m/%Y %H:%M:%S", errors="coerce")
+    df = df[df["fueltype"] == fueltype].copy()
+    df = df[df["price"].notna() & (df["price"] > 0)]
+    daily = (
+        df.groupby(df["lastupdated"].dt.date)["price"]
+        .mean()
+        .reset_index()
+    )
+    daily.columns = ["day", "price"]
+    daily["day"] = pd.to_datetime(daily["day"])
+    daily = daily.sort_values("day").reset_index(drop=True)
+    return daily
 
 
 def naive_baseline_forecast(history: pd.Series, horizon: int) -> np.ndarray:

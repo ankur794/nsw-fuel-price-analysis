@@ -2,16 +2,27 @@ import streamlit as st
 import pandas as pd
 import numpy as np
 import matplotlib.pyplot as plt
+import glob
+import os
 from datetime import datetime
 
 st.set_page_config(page_title="NSW Fuel Price Analysis", page_icon="⛽", layout="wide")
 
+DATA_DIR = "data/prices"
+
 @st.cache_data
 def load_data():
-    df = pd.read_csv("fuel_prices_history.csv")
+    files = sorted(glob.glob(os.path.join(DATA_DIR, "*.csv.gz")))
+    if not files:
+        st.error(f"No price files found in {DATA_DIR}/")
+        st.stop()
+    df = pd.concat(
+        [pd.read_csv(f, compression="gzip") for f in files],
+        ignore_index=True,
+    )
     df['pull_time'] = pd.to_datetime(df['pull_time'])
-    df = df.drop_duplicates(subset=['pull_time', 'stationcode', 'fueltype'])
-    df['day'] = df['pull_time'].dt.date
+    df['lastupdated'] = pd.to_datetime(df['lastupdated'], format='%d/%m/%Y %H:%M:%S', errors='coerce')
+    df['day'] = df['lastupdated'].dt.date
     return df
 
 @st.cache_data
@@ -50,7 +61,7 @@ st.sidebar.title("⛽ Controls")
 fuel_types = sorted(df['fueltype'].unique())
 default_index = fuel_types.index('E10') if 'E10' in fuel_types else 0
 choice = st.sidebar.selectbox("Fuel type", fuel_types, index=default_index)
-st.sidebar.caption(f"Data window: {df['day'].min()} to {df['day'].max()}")
+st.sidebar.caption(f"Data window: {df['day'].min()} to {df['day'].max()} (by price update date)")
 st.sidebar.caption("Data source: NSW FuelCheck API")
 
 # ---------- Header ----------
@@ -62,11 +73,18 @@ st.write(
 )
 
 # Shared latest priced + located data
-latest_pull = df['pull_time'].max()
-latest = df[(df['pull_time'] == latest_pull) & (df['fueltype'] == choice)].copy()
+# "Latest" = most recent lastupdated price for each (stationcode, fueltype)
+latest = (
+    df[df['fueltype'] == choice]
+    .sort_values('lastupdated')
+    .drop_duplicates(subset=['stationcode', 'fueltype'], keep='last')
+    .copy()
+)
 if stations is not None:
     priced = latest.merge(stations, on='stationcode', how='inner').dropna(subset=['latitude', 'longitude', 'price'])
-    priced['updated'] = priced['lastupdated'].apply(time_ago)
+    priced['updated'] = priced['lastupdated'].apply(
+        lambda x: time_ago(x.strftime('%d/%m/%Y %H:%M:%S') if hasattr(x, 'strftime') else str(x))
+    )
 else:
     priced = None
 

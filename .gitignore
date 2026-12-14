@@ -4,3 +4,5 @@ cron_log.txt
 __pycache__/
 .ipynb_checkpoints/
 .DS_Store
+fuel.db
+fuel_prices_history.csv
