@@ -2159,7 +2159,6 @@ stationcode,name,address,latitude,longitude,brand
 669,Shell Reddy Express Forestville,"665-671 Warringah Rd (Cnr Cook St), Forestville NSW 2087",-33.76068,151.218168,Reddy Express
 670,EG Ampol Fairy Meadow,"47 Princes Highway, Fairy Meadow NSW 2519",-34.393972,150.892534,EG Ampol
 671,EG Ampol Batemans Bay,"27 Vesper Street (Cnr Princes Hwy & Guy St), Batemans Bay NSW 2536",-35.712184,150.174188,EG Ampol
-672,EG Ampol Hoxton Park,"490 Cowpasture Road, Hoxton Park NSW 2171",-33.915883,150.854738,EG Ampol
 673,Ampol Foodary Marrickville,"490 Illawarra Road (Cnr Hill Street), Marrickville NSW 2204",-33.918487,151.146002,Ampol
 675,EG Ampol Peakhurst,"742 Forest Road, Peakhurst NSW 2210",-33.957531,151.068137,EG Ampol
 676,EG Ampol Moama,"2 Perricoota Rd, Moama NSW 2731",-36.106522,144.75068,EG Ampol
@@ -2226,6 +2225,7 @@ stationcode,name,address,latitude,longitude,brand
 935,Shell Reddy Express Terrigal,"250 Terrigal Dr (Cnr Bellbird Ave), Terrigal NSW 2260",-33.440214,151.433848,Reddy Express
 936,Ampol Foodary Bomaderry,"341 Princes Hwy, Bomaderry NSW 2541",-34.845652,150.59476,Ampol Foodary
 942,Ampol Foodary Chatswood,"572 Pacific Hwy, Chatswood NSW 2067",-33.803715,151.179001,Ampol Foodary
+945,Ampol Foodary Heathcote Nb,"1403 Princes Hwy, Heathcote NSW 2233",-34.090595,151.003738,Ampol Foodary
 946,Shell Express Charlestown,"128 Pacific Hwy, Charlestown NSW 2290",-32.965372,151.695065,Shell Express
 952,Ampol Foodary Tweed Heads West,"96-98 Kennedy Dr Cnr Barrett St, Tweed Heads West NSW 2485",-28.186754,153.523142,Ampol Foodary
 955,Ampol Foodary Glenbrook,"78 Great Western Hwy Cnr Ross St, Glenbrook NSW 2773",-33.765306,150.621448,Ampol Foodary
