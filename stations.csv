@@ -66,6 +66,7 @@ stationcode,name,address,latitude,longitude,brand
 2319,Metro Fuel Ulladulla,"74 Princess Highway, ULLADULLA NSW 2539",-35.350742,150.475984,Metro Fuel
 2322,Ampol Foodary Werrington,"Dunheved Road, WERRINGTON NSW 2747",-33.745821,150.741051,Ampol Foodary
 2324,Shell Oberon,"1 Horace St, OBERON NSW 2787",-33.698365,149.859187,Shell
+2326,Sussex Inlet Service Station,"1 Jacobs Dr, SUSSEX INLET NSW 2540",-35.158315,150.584045,Budget
 2331,BP Penshurst,"494 Forest Rd, PENSHURST NSW 2222",-33.96333,151.090139,BP
 2336,Ampol Foodary Dural,"917-923 Old Northern Rd, DURAL NSW 2158",-33.68313,151.028749,Ampol Foodary
 2337,Ampol Foodary Cherrybrook,"67 Shepherds Dr, CHERRYBROOK NSW 2126",-33.720696,151.045165,Ampol Foodary
@@ -356,7 +357,6 @@ stationcode,name,address,latitude,longitude,brand
 17831,Ampol Foodary Lilli Pilli,"481 Port Hacking Road, LILLI PILLI NSW 2229",-34.052346,151.121541,Ampol Foodary
 17834,U-Go East Maitland (Un-manned),"Newcastle St & William St, EAST MAITLAND NSW 2323",-32.748697,151.582952,U-Go
 17836,Ampol Foodary Rutherford West,"387 New England Hwy, RUTHERFORD NSW 2320",-32.707904,151.507374,Ampol Foodary
-17973,Ampol Foodary Wingham,"Cnr Isabella Street and Primrose Street, WINGHAM NSW 2429",-31.868026,152.371492,Ampol Foodary
 17974,Caroona Store,"Post Office Residence 8 Boundary St, CAROONA NSW 2343",-31.4065199,150.4254653,Independent
 17975,BP FOX HILLS,"152 Toongabbie Rd, GIRRAWEEN NSW 2145",-33.7956395,150.9390745,BP
 17981,Ampol Foodary Moorebank,"216 Newbridge Rd, MOOREBANK NSW 2170",-33.9293153,150.9550957,Ampol Foodary
@@ -577,6 +577,7 @@ stationcode,name,address,latitude,longitude,brand
 18474,Bulga Servo,"2046 PUTTY RD, BULGA NSW 2330",-32.6529228,151.0201886,Independent
 18475,Metro Wollongong,"394 CROWN ST, WOLLONGONG NSW 2500",-34.4257988,150.8776085,Metro Fuel
 18476,Logan & Hitchens,"53 LAKE ST, GANMAIN NSW 2702",-34.7924137,147.0384362,Independent
+18477,Wagga Fuel (Leeton),"98 KURRAJONG AV, LEETON NSW 2705",-34.55486,146.408893,Shell
 18481,7-Eleven Metford,"456, Metford Road, Metford NEW SOUTH WALES 2323",-32.761177,151.600376,7-Eleven
 18482,Transwest Mungindi,"30 ST GEORGE ST, MUNGINDI NSW 2406",-28.9781544,148.9980125,Transwest Fuels
 18485,Bombala Servo,"77 MAYBE ST, BOMBALA NSW 2632",-36.909299,149.2414277,Independent
@@ -725,7 +726,6 @@ stationcode,name,address,latitude,longitude,brand
 18705,Metro Petroleum Bellambi,"209-211 ROTHERY ST, BELLAMBI NSW 2518",-34.3683389,150.910013,Metro Fuel
 18706,Metro Greenacre,"1 DAVID ST, GREENACRE NSW 2190",-33.89640329,151.05927226,Metro Fuel
 18709,Riordan Fuels Express Diesel,"503 COOLAC RD, COOLAC NSW 2727",-34.9223018,148.1655257,Independent
-18708,S24 Broken Hill Blende Street,"1 BLENDE ST, BROKEN HILL NSW 2880",-31.96460287,141.45349069,Shell
 18710,METRO PETROLEUM BLACKTOWN FLUSHCOMBE,"140 FLUSHCOMBE RD, BLACKTOWN NSW 2148",-33.7775284,150.9078124,Metro Fuel
 18711,BP Nicholls,"6 GOLD CREEK RD, NICHOLLS ACT 2913",-35.1935302,149.0869347,BP
 18713,METRO PETROLEUM MITCHELL,"2 CALLAN ST, MITCHELL ACT 2911",-35.2145112,149.1433166,Metro Fuel
@@ -2159,6 +2159,7 @@ stationcode,name,address,latitude,longitude,brand
 669,Shell Reddy Express Forestville,"665-671 Warringah Rd (Cnr Cook St), Forestville NSW 2087",-33.76068,151.218168,Reddy Express
 670,EG Ampol Fairy Meadow,"47 Princes Highway, Fairy Meadow NSW 2519",-34.393972,150.892534,EG Ampol
 671,EG Ampol Batemans Bay,"27 Vesper Street (Cnr Princes Hwy & Guy St), Batemans Bay NSW 2536",-35.712184,150.174188,EG Ampol
+672,EG Ampol Hoxton Park,"490 Cowpasture Road, Hoxton Park NSW 2171",-33.915883,150.854738,EG Ampol
 673,Ampol Foodary Marrickville,"490 Illawarra Road (Cnr Hill Street), Marrickville NSW 2204",-33.918487,151.146002,Ampol
 675,EG Ampol Peakhurst,"742 Forest Road, Peakhurst NSW 2210",-33.957531,151.068137,EG Ampol
 676,EG Ampol Moama,"2 Perricoota Rd, Moama NSW 2731",-36.106522,144.75068,EG Ampol
@@ -2172,6 +2173,7 @@ stationcode,name,address,latitude,longitude,brand
 688,EG Ampol Casino,"130 Canterbury St (Cnr The Summerland Way), Casino NSW 2470",-28.862314,153.04645,EG Ampol
 689,EG Ampol Goonellabah,"2 Simeoni Drive, Goonellabah NSW 2480",-28.821413,153.327793,EG Ampol
 691,Shell Reddy Express Armidale,"89-93 Marsh St, Armidale NSW 2350",-30.512969,151.669795,Reddy Express
+692,EG Ampol Albury,"515 Young Street, Albury NSW 2640",-36.080631,146.923522,EG Ampol
 693,EG Ampol Corowa,"Cnr Queen & Parliament Streets, Corowa NSW 2646",-36.000344,146.390444,EG Ampol
 694,EG Ampol Broken Hill,"Cnr Galena & Mercury Sts, Broken Hill NSW 2880",-31.961944,141.449201,EG Ampol
 695,EG Ampol Ulladulla,"155-157 Princes Highway, Ulladulla NSW 2539",-35.363187,150.472685,EG Ampol
@@ -3290,6 +3292,7 @@ stationcode,name,address,latitude,longitude,brand
 20991,AMPOL MENAI,Cnr Allison Crescent & Old Menai Rd Menai NSW 2234,-34.016160671,151.01374274559,Ampol
 20992,Prime Blakehurst,"338 PRINCES HWY, CARSS PARK NSW 2221",-33.98662637,151.11264368,Prime
 20993,Metro Petroleum Goulburn,"62 CLINTON ST, GOULBURN NSW 2580",-34.75756977,149.71400616,Metro Fuel
+20994,OTR Cooranbong M1 Northbound,"266 NEWPORT RD, COORANBONG NSW 2265",-33.06816009,151.47547163,Shell
 20995,National Museum of Australia AC Charger,"Lawson Crescent, Acton Peninsula Acton ACT 2601",-35.2924,149.119482,Solar Hub Charge
 20996,Ampol Tahmoor,"2900 REMEMBRANCE DVWY, BARGO NSW 2574",-34.24456118,150.57791151,Ampol
 20997,SolarHub Charge Lakeview Square,"LAKE VIEW SQUARE & 21 BENJAMIN WAY, BELCONNEN ACT 2617",-35.23656172,149.06780224,Solar Hub Charge
