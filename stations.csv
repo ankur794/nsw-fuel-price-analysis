@@ -66,7 +66,6 @@ stationcode,name,address,latitude,longitude,brand
 2319,Metro Fuel Ulladulla,"74 Princess Highway, ULLADULLA NSW 2539",-35.350742,150.475984,Metro Fuel
 2322,Ampol Foodary Werrington,"Dunheved Road, WERRINGTON NSW 2747",-33.745821,150.741051,Ampol Foodary
 2324,Shell Oberon,"1 Horace St, OBERON NSW 2787",-33.698365,149.859187,Shell
-2326,Sussex Inlet Service Station,"1 Jacobs Dr, SUSSEX INLET NSW 2540",-35.158315,150.584045,Budget
 2331,BP Penshurst,"494 Forest Rd, PENSHURST NSW 2222",-33.96333,151.090139,BP
 2336,Ampol Foodary Dural,"917-923 Old Northern Rd, DURAL NSW 2158",-33.68313,151.028749,Ampol Foodary
 2337,Ampol Foodary Cherrybrook,"67 Shepherds Dr, CHERRYBROOK NSW 2126",-33.720696,151.045165,Ampol Foodary
@@ -116,7 +115,6 @@ stationcode,name,address,latitude,longitude,brand
 2434,Packsaddle Roadhouse,"Packsaddle Roadhouse 17242 Silver City Hwy, PACKSADDLE NSW 2880",-30.610225,141.96671,Independent
 2436,Ampol Foodary Waitara,"59-61 Pacific Highway, WAITARA NSW 2077",-33.710531,151.102447,Ampol Foodary
 2439,United Terrey HILLS,"43 Booralie Rd, TERREY HILLS NSW 2084",-33.680181,151.225022,United
-2440,Ampol Foodary Randwick,"2 Alison Rd, RANDWICK NSW 2031",-33.906604,151.232031,Ampol Foodary
 2441,Mobil Five Ways Servo Tumut,"3 Blowering Rd, TUMUT NSW 2720",-35.311298,148.23069,Mobil
 2442,Ampol Foodary Wentworthville,"313 Great Western Hwy, SOUTH WENTWORTHVILLE NSW 2145",-33.816223,150.971793,Ampol Foodary
 2447,Stewarts Garage,"60 Bombala Street, DELEGATE NSW 2633",-37.044002,148.939835,Caltex
@@ -357,6 +355,7 @@ stationcode,name,address,latitude,longitude,brand
 17831,Ampol Foodary Lilli Pilli,"481 Port Hacking Road, LILLI PILLI NSW 2229",-34.052346,151.121541,Ampol Foodary
 17834,U-Go East Maitland (Un-manned),"Newcastle St & William St, EAST MAITLAND NSW 2323",-32.748697,151.582952,U-Go
 17836,Ampol Foodary Rutherford West,"387 New England Hwy, RUTHERFORD NSW 2320",-32.707904,151.507374,Ampol Foodary
+17973,Ampol Foodary Wingham,"Cnr Isabella Street and Primrose Street, WINGHAM NSW 2429",-31.868026,152.371492,Ampol Foodary
 17974,Caroona Store,"Post Office Residence 8 Boundary St, CAROONA NSW 2343",-31.4065199,150.4254653,Independent
 17975,BP FOX HILLS,"152 Toongabbie Rd, GIRRAWEEN NSW 2145",-33.7956395,150.9390745,BP
 17981,Ampol Foodary Moorebank,"216 Newbridge Rd, MOOREBANK NSW 2170",-33.9293153,150.9550957,Ampol Foodary
@@ -1923,7 +1922,6 @@ stationcode,name,address,latitude,longitude,brand
 344,BP Artarmon,"422 Pacific Hwy, Artarmon NSW 2064",-33.81137,151.17555,BP
 345,BP Ashfield,"580-586 Parramatta Road, Croydon NSW 2132",-33.87388,151.12688,BP
 346,BP Balgowlah,"485 Sydney Road, Balgowlah NSW 2093",-33.795281,151.255873,BP
-347,Shell Reddy Express Forster,"2 The Lakes Way, Forster NSW 2428",-32.194513,152.514473,Reddy Express
 348,BP Camperdown,"Cnr Parramatta & Missenden Roads, Camperdown NSW 2050",-33.886251,151.179144,BP
 349,BP Caringbah,"Cnr Captain Cook Dve & Cawarra Rd, Caringbah NSW 2229",-34.032899,151.125228,BP
 352,BP Quakers Hill,"45 Hambledon Road, Quakers Hill NSW 2763",-33.717458,150.892029,BP
@@ -2066,6 +2064,7 @@ stationcode,name,address,latitude,longitude,brand
 540,EG Ampol Green Hills,"Molly Morgan Drive (Stockland Green Hills), East Maitland NSW 2323",-32.761794,151.592765,EG Ampol
 541,EG Ampol Cooma,"Cnr Bombala & Massie Streets, Cooma NSW 2630",-36.233592,149.12668,EG Ampol
 542,EG Ampol Emu Plains,"283 Great Western Hwy (Cnr Russell St), Emu Plains NSW 2750",-33.753751,150.653086,EG Ampol
+543,EG Ampol Forster,"16 Breese Parade, Forster NSW 2428",-32.199973,152.52235,EG Ampol
 544,EG Ampol Marsfield,"Cnr Epping & Balaclava Road, Marsfield NSW 2122",-33.778378,151.107365,EG Ampol
 545,EG Ampol Plumpton,"Jersey Road (Plumpton Market Place), Plumpton NSW 2761",-33.744743,150.83688,EG Ampol
 547,EG Ampol Coffs Harbour,"Pacific Hwy (Park Beach Plaza), Coffs Harbour NSW 2450",-30.280944,153.131961,EG Ampol
@@ -2223,7 +2222,6 @@ stationcode,name,address,latitude,longitude,brand
 907,Ampol Foodary Wyong M1 Northbound Petrol,"M1 Northbound, Wyong NSW 2259",-33.255965,151.402726,Ampol Foodary
 913,Shell Reddy Express Broadmeadow,"2 Brunker Rd, Broadmeadow NSW 2292",-32.925089,151.736426,Reddy Express
 924,Shell Reddy Express North Ryde,"275 Lane Cove Rd, North Ryde NSW 2113",-33.785039,151.128758,Reddy Express
-925,Ampol Foodary Yass,"1715 Yass Valley Way, Yass NSW 2582",-34.806963,148.88252,Ampol Foodary
 935,Shell Reddy Express Terrigal,"250 Terrigal Dr (Cnr Bellbird Ave), Terrigal NSW 2260",-33.440214,151.433848,Reddy Express
 936,Ampol Foodary Bomaderry,"341 Princes Hwy, Bomaderry NSW 2541",-34.845652,150.59476,Ampol Foodary
 942,Ampol Foodary Chatswood,"572 Pacific Hwy, Chatswood NSW 2067",-33.803715,151.179001,Ampol Foodary
