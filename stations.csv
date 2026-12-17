@@ -228,6 +228,7 @@ stationcode,name,address,latitude,longitude,brand
 17135,7-Eleven Charlestown,"271-273 Charlestown Rd, CHARLESTOWN NSW 2290",-32.9580218,151.689795,7-Eleven
 17138,7-Eleven Edgeworth,"745 Main Rd, EDGEWORTH NSW 2285",-32.9235802,151.6212248,7-Eleven
 17139,7-Eleven Baulkham Hills,"217-219 Seven Hills Rd, BAULKHAM HILLS NSW 2153",-33.7555124,150.963514,7-Eleven
+17140,7-Eleven Moorebank,"98-102 Heathcote Rd, MOOREBANK NSW 2170",-33.9380819,150.9395525,7-Eleven
 17142,7-Eleven Seven Hills,"151 Prospect Hwy, SEVEN HILLS NSW 2147",-33.7689361,150.9426804,7-Eleven
 17141,7-Eleven Glendale,"397 Main Rd, CARDIFF NSW 2285",-32.9339267,151.6562059,7-Eleven
 17143,7-Eleven Yagoona,"519 Hume Hwy, YAGOONA NSW 2199",-33.9076093,151.0207726,7-Eleven
@@ -2222,6 +2223,7 @@ stationcode,name,address,latitude,longitude,brand
 907,Ampol Foodary Wyong M1 Northbound Petrol,"M1 Northbound, Wyong NSW 2259",-33.255965,151.402726,Ampol Foodary
 913,Shell Reddy Express Broadmeadow,"2 Brunker Rd, Broadmeadow NSW 2292",-32.925089,151.736426,Reddy Express
 924,Shell Reddy Express North Ryde,"275 Lane Cove Rd, North Ryde NSW 2113",-33.785039,151.128758,Reddy Express
+925,Ampol Foodary Yass,"1715 Yass Valley Way, Yass NSW 2582",-34.806963,148.88252,Ampol Foodary
 935,Shell Reddy Express Terrigal,"250 Terrigal Dr (Cnr Bellbird Ave), Terrigal NSW 2260",-33.440214,151.433848,Reddy Express
 936,Ampol Foodary Bomaderry,"341 Princes Hwy, Bomaderry NSW 2541",-34.845652,150.59476,Ampol Foodary
 942,Ampol Foodary Chatswood,"572 Pacific Hwy, Chatswood NSW 2067",-33.803715,151.179001,Ampol Foodary
