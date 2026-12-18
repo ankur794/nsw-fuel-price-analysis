@@ -115,6 +115,7 @@ stationcode,name,address,latitude,longitude,brand
 2434,Packsaddle Roadhouse,"Packsaddle Roadhouse 17242 Silver City Hwy, PACKSADDLE NSW 2880",-30.610225,141.96671,Independent
 2436,Ampol Foodary Waitara,"59-61 Pacific Highway, WAITARA NSW 2077",-33.710531,151.102447,Ampol Foodary
 2439,United Terrey HILLS,"43 Booralie Rd, TERREY HILLS NSW 2084",-33.680181,151.225022,United
+2440,Ampol Foodary Randwick,"2 Alison Rd, RANDWICK NSW 2031",-33.906604,151.232031,Ampol Foodary
 2441,Mobil Five Ways Servo Tumut,"3 Blowering Rd, TUMUT NSW 2720",-35.311298,148.23069,Mobil
 2442,Ampol Foodary Wentworthville,"313 Great Western Hwy, SOUTH WENTWORTHVILLE NSW 2145",-33.816223,150.971793,Ampol Foodary
 2447,Stewarts Garage,"60 Bombala Street, DELEGATE NSW 2633",-37.044002,148.939835,Caltex
@@ -183,7 +184,6 @@ stationcode,name,address,latitude,longitude,brand
 16884,Independent Berridale,"68 Jindabyne Rd, BERRIDALE NSW 2628",-36.3654151,148.8270027,Independent
 16887,U-Go Taren Point,"114 Taren Point Rd, TAREN POINT NSW 2229",-34.0206558,151.1218918,U-Go
 16890,Ampol Foodary Gilgandra,"6425 Newell Hwy, GILGANDRA NSW 2827",-31.7254443,148.6527967,Ampol Foodary
-16896,Lowes Petroleum Service,"13 Midkin St, GARAH NSW 2405",-29.0739201,149.6336136,Lowes
 16898,Ampol Foodary Mudgee,"114-118 Church St, MUDGEE NSW 2850",-32.5942803,149.5876199,Ampol Foodary
 16899,Transwest Fuels,"50e Fitzroy St, WALCHA NSW 2354",-30.9860216,151.5961045,Transwest Fuels
 16900,TASCO Wentworth,"17 Sandwych St, WENTWORTH NSW 2648",-34.1067925,141.917973,Ampol
@@ -3289,7 +3289,7 @@ stationcode,name,address,latitude,longitude,brand
 20988,Shell Urbanista St Helens Park,"LOT 201 APPIN RD, ST HELENS PARK NSW 2560",-34.10575919,150.80057695,Shell
 20989,United Singleton,"58-62 JOHN ST, SINGLETON NSW 2330",-32.56705743,151.16495403,United
 20990,BP West Hoxton,"104 FIFTEENTH AV, WEST HOXTON NSW 2171",-33.9227852,150.83883414,BP
-20991,AMPOL MENAI,Cnr Allison Crescent & Old Menai Rd Menai NSW 2234,-34.016160671,151.01374274559,Ampol
+20991,AMPOL MENAI,Cnr Allison Crescent & Old Menai Rd Menai NSW 2234,-34.0161607,151.0137427,Ampol
 20992,Prime Blakehurst,"338 PRINCES HWY, CARSS PARK NSW 2221",-33.98662637,151.11264368,Prime
 20993,Metro Petroleum Goulburn,"62 CLINTON ST, GOULBURN NSW 2580",-34.75756977,149.71400616,Metro Fuel
 20994,OTR Cooranbong M1 Northbound,"266 NEWPORT RD, COORANBONG NSW 2265",-33.06816009,151.47547163,Shell
