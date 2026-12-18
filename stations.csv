@@ -1668,7 +1668,6 @@ stationcode,name,address,latitude,longitude,brand
 17,BP Glendenning,"646 Richmond Rd, Glendenning NSW 2761",-33.73762,150.853221,BP
 18,Shell Reddy Express St Clair,"247 Banks Drive (Cnr Mamre Rd), St Clair NSW 2759",-33.788333,150.771411,Reddy Express
 19,Shell Reddy Express Singleton (Nsw),"69-73 George St, Singleton NSW 2330",-32.5629,151.175536,Reddy Express
-20,Shell Reddy Express Emerald Beach,"1140-1140A Solitary Islands Way, Emerald Beach NSW 2456",-30.16434,153.18148,Reddy Express
 21,Shell Reddy Express Eastern Creek,"611 Great Western Hwy (Cnr Brabham Drv), Eastern Creek NSW 2766",-33.792159,150.871489,Reddy Express
 22,Shell Reddy Express Gorokan,"67 Wallarah Rd (Cnr Edith St), Gorokan NSW 2263",-33.25654,151.507969,Reddy Express
 23,Shell Reddy Express Lake Munmorah,"260 Pacific Hwy (Cnr Basford Road), Doyalson North NSW 2259",-33.186301,151.548878,Reddy Express
@@ -2077,6 +2076,7 @@ stationcode,name,address,latitude,longitude,brand
 553,EG Ampol Queanbeyan,"196 Crawford Street, Queanbeyan NSW 2620",-35.351599,149.233485,EG Ampol
 557,Shell Reddy Express Captain Cook Bridge,"102-108 Taren Point Road, Taren Point NSW 2229",-34.020123,151.122117,Reddy Express
 558,Shell Reddy Express Stanmore,"308-310 Parramatta Road, Stanmore NSW 2048",-33.888444,151.164376,Reddy Express
+559,U-GO MORISSET (Unmanned),"125 Dora Street, Morisset NSW 2264",-33.111578,151.481614,U-Go
 561,EG Ampol Dapto,"83 Byamee Street, Dapto NSW 2530",-34.495174,150.796093,EG Ampol
 562,EG Ampol Moorebank,"Cnr Dredge & Stockton Avenue, Moorebank NSW 2170",-33.931329,150.948838,EG Ampol
 563,EG Ampol Shellharbour,"New Lake Entrance Road (Shellharbour City Centre), Shellharbour NSW 2529",-34.564539,150.82999,EG Ampol
@@ -2815,7 +2815,6 @@ stationcode,name,address,latitude,longitude,brand
 20031,Metro Petroleum Redhead,"100 COLLIER ST, REDHEAD NSW 2290",-33.00877999,151.71026603,Metro Fuel
 20032,Metro Charlestown,"132-138 PACIFIC HWY, CHARLESTOWN NSW 2290",-32.96494614,151.69521097,Metro Fuel
 20033,MEDCO PETROLEUM ROSELANDS,"218 KING GEORGES RD, ROSELANDS NSW 2196",-33.93304215,151.07349211,Independent
-20034,Astron Turvey Park,"31 BOURKE ST, TURVEY PARK NSW 2650",-35.12629088,147.35474761,ASTRON
 20036,PKs Olde General Store,"73 ALLANDALE RD, CESSNOCK NSW 2325",-32.82452476,151.35236701,PK's
 20037,United Tomingley,"7 MERILBA ST, TOMINGLEY NSW 2869",-32.57139387,148.22160916,United
 20041,Tambar Springs General Store,"76 TAMBAR RD, TAMBAR SPRINGS NSW 2381",-31.34602,149.82863,Independent
