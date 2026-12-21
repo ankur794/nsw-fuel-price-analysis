@@ -1014,7 +1014,6 @@ stationcode,name,address,latitude,longitude,brand
 19331,Mollymook Surfbeach Motel,"2 Shepherd St, Mollymook NSW 2539",-35.339796,150.4728481,Tesla
 19332,Moruya Golf Club,"28A Evans St, Moruya NSW 2537",-35.9139953,150.0753668,Tesla
 19333,Mosman Council,"6 Myahgah Rd, Mosman NSW 2088",-33.8255979,151.2413993,Evie Networks
-19334,Mount Druitt Hub,"9 Ayres Grove, Mount Druitt NSW 2770",-33.7673709,150.8217792,Chargefox
 19335,Mountain Ridge Wines,"11 Coolangatta Rd, Coolangatta NSW 2535",-34.8402325,150.7320802,Tesla
 19336,Mountain Ridge Wines,"11 Coolangatta Rd, Coolangatta NSW 2535",-34.8402325,150.7321802,EVUp
 19337,Mudgee Information Centre,"84 Market St, Mudgee NSW 2850",-32.5903292,149.5853481,Tesla
@@ -2462,6 +2461,7 @@ stationcode,name,address,latitude,longitude,brand
 1496,BP North Rocks,"369 North Rocks Rd, North Rocks NSW 2151",-33.769346,151.031858,BP
 1497,Hastings Co-op Depot,"229 High Street, Wauchope NSW 2446",-31.468377,152.715021,Ampol
 1499,Independent Port Macquarie,"156 Gordon St, Port Macquarie NSW 2444",-31.435199,152.900581,Independent
+1502,Mobil 1 Carlingford Car Care,"482 North Rocks Rd, Carlingford NSW 2118",-33.765073,151.057902,Mobil 1 Carlingford Car Care
 1504,Independent Coomba Park,"11 Kirribilli Avenue, Coomba Park NSW 2428",-32.236469,152.474101,Independent
 1507,Independent Guyra,"2 Lagoon St, Guyra NSW 2365",-30.217096,151.667342,Independent
 1509,Your Fuel Coniston,"136 Gladstone St, Coniston NSW 2500",-34.438605,150.883878,Westside
@@ -2925,6 +2925,7 @@ stationcode,name,address,latitude,longitude,brand
 20184,Shell Tolland,"229 BOURKE ST, TOLLAND NSW 2650",-35.14286249,147.35141795,Shell
 20185,PEARL LITHGOW,"1106 GREAT WESTERN HWY, BOWENFELS NSW 2790",-33.48425726,150.13486967,Pearl Energy
 20186,BP West Pymble,"45 YANKO RD, WEST PYMBLE NSW 2073",-33.76207925,151.12852545,BP
+20187,Metro Petroleum Kahibah,"93A WALLSEND ST, KAHIBAH NSW 2290",-32.96324988,151.70996498,Metro Fuel
 20188,PEARL ENERGY BUNGENDORE,"42 MALBON ST, BUNGENDORE NSW 2621",-35.2561968,149.44263135,Pearl Energy
 20189,Metro Tuggerawong,"2 CADONIA RD, TUGGERAWONG NSW 2259",-33.28061881,151.48044183,Metro Fuel
 20190,Riverview Servo,"595 OCEAN DR, NORTH HAVEN NSW 2443",-31.64041273,152.8155255,Independent
@@ -3253,7 +3254,6 @@ stationcode,name,address,latitude,longitude,brand
 20951,Metro Prestons,"14 BERNERA RD, PRESTONS NSW 2170",-33.93576994,150.86926728,Metro Fuel
 20952,Boland Petroleum Independent (Graincorp Site) (Self Serve),Bullus Drive Moree NSW 2400,-29.493912,149.855055,Ampol
 20953,Nicholson Petroleum Forbes,"11-13 RANKIN ST, FORBES NSW 2871",-33.38231865,148.01084854,Independent
-20954,Mobil 1 Carlingford Car Care (Unmanned),486 North Rocks Road Carlingford NSW 2118,-33.765044,151.057905,Mobil 1 Carlingford Car Care
 20955,TRANSWEST TENTERFIELD,"154-162 HIGH ST,  NSW 2372 TENTERFIELD NSW 2372",-29.053501423916,152.021099594142,Transwest Fuels
 20956,Transwest Armidale,1 Shand Drive Armidale NSW 2350,-30.53002667,151.61910624,Transwest Fuels
 20957,Metro Petroleum Lansvale,"115-119 Hume Hwy, Lansvale NSW 2166",-33.893737,150.95879,Metro Fuel
