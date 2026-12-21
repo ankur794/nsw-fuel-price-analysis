@@ -1972,7 +1972,6 @@ stationcode,name,address,latitude,longitude,brand
 408,BP Crossroads,"615-617 Hume Hwy, CASULA NSW 2170",-33.9551991,150.8949626,BP
 409,BP Dural,"582 Old Northern Road, Dural NSW 2158",-33.695898,151.028141,BP
 410,BP Forestville,"632 Warringah Road, Forestville NSW 2087",-33.760003,151.214383,BP
-412,BP Rutherford,"360 New England Hwy, Rutherford NSW 2320",-32.710116,151.516728,BP
 413,Shell Reddy Express Dundas,"199-203 Kissing Point Rd (Cnr Kirby St), Dundas NSW 2117",-33.799108,151.045362,Reddy Express
 414,BP Springwood,"28 Great Western Highway, Valley Heights NSW 2777",-33.701788,150.581847,BP
 415,BP Tumbi Umbi,"Cnr Wyong Rd & Mingara Dve, Tumbi Umbi NSW 2261",-33.36272,151.44428,BP
@@ -2213,6 +2212,7 @@ stationcode,name,address,latitude,longitude,brand
 876,Ampol Hexham Diesel Stop,"360 Old Maitland Rd Cnr Pacific Hwy, Hexham NSW 2322",-32.827955,151.684425,Ampol
 879,Shell Reddy Express Raymond Terrace,"105 Pacific Hwy (Cnr Kangaroo St), Raymond Terrace NSW 2324",-32.760979,151.748708,Reddy Express
 880,Ampol Foodary Windsor South,"741 George St, Windsor South NSW 2756",-33.638526,150.785041,Ampol Foodary
+889,Ampol Foodary Luddenham,"105 WILLMINGTON RD, LUDDENHAM NSW 2745",-33.8750603,150.6888912,Ampol Foodary
 890,Shell Reddy Express Heathcote,"1355 Princess Hwy (Cnr Oliver Rd), Heathcote NSW 2233",-34.087761,151.007418,Reddy Express
 891,Shell Reddy Express Umina,"1-3 Sydney Ave (Cnr Ocean Beach Rd), Umina NSW 2257",-33.521144,151.316491,Reddy Express
 901,Ampol Foodary Wyong M1 Southbound Petrol,"M1 Southbound, Wyong NSW 2259",-33.252841,151.405549,Ampol Foodary
@@ -3238,6 +3238,7 @@ stationcode,name,address,latitude,longitude,brand
 20935,Metro Revesby West,"10 MILPERRA RD, REVESBY NSW 2212",-33.93837122,151.01719245,Metro Fuel
 20936,IOR Yass,"10 INDUSTRIAL CL, YASS NSW 2582",-34.8094453,148.87945743,IOR Group
 20937,OTR Warrawong South,"75-77 KING ST, WARRAWONG NSW 2502",-34.49038132,150.88881505,Shell
+20938,Shell Willow Tree,"8589 NEW ENGLAND HWY, WILLOW TREE NSW 2339",-31.6357352,150.72260971,Shell
 20940,Metro Blacktown Richmond Rd,"69 RICHMOND RD, BLACKTOWN NSW 2148",-33.7638661,150.90244515,Metro Fuel
 20941,Metro Petroleum Doonside,"198 HILL END RD, DOONSIDE NSW 2767",-33.74721659,150.87224381,Metro Fuel
 20942,Metro Petroleum Marrickville,"93-99 ADDISON RD, MARRICKVILLE NSW 2204",-33.90243062,151.1645484,Metro Fuel
