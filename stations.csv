@@ -1972,6 +1972,7 @@ stationcode,name,address,latitude,longitude,brand
 408,BP Crossroads,"615-617 Hume Hwy, CASULA NSW 2170",-33.9551991,150.8949626,BP
 409,BP Dural,"582 Old Northern Road, Dural NSW 2158",-33.695898,151.028141,BP
 410,BP Forestville,"632 Warringah Road, Forestville NSW 2087",-33.760003,151.214383,BP
+412,BP Rutherford,"360 New England Hwy, Rutherford NSW 2320",-32.710116,151.516728,BP
 413,Shell Reddy Express Dundas,"199-203 Kissing Point Rd (Cnr Kirby St), Dundas NSW 2117",-33.799108,151.045362,Reddy Express
 414,BP Springwood,"28 Great Western Highway, Valley Heights NSW 2777",-33.701788,150.581847,BP
 415,BP Tumbi Umbi,"Cnr Wyong Rd & Mingara Dve, Tumbi Umbi NSW 2261",-33.36272,151.44428,BP
@@ -2461,7 +2462,6 @@ stationcode,name,address,latitude,longitude,brand
 1496,BP North Rocks,"369 North Rocks Rd, North Rocks NSW 2151",-33.769346,151.031858,BP
 1497,Hastings Co-op Depot,"229 High Street, Wauchope NSW 2446",-31.468377,152.715021,Ampol
 1499,Independent Port Macquarie,"156 Gordon St, Port Macquarie NSW 2444",-31.435199,152.900581,Independent
-1502,Mobil 1 Carlingford Car Care,"482 North Rocks Rd, Carlingford NSW 2118",-33.765073,151.057902,Mobil 1 Carlingford Car Care
 1504,Independent Coomba Park,"11 Kirribilli Avenue, Coomba Park NSW 2428",-32.236469,152.474101,Independent
 1507,Independent Guyra,"2 Lagoon St, Guyra NSW 2365",-30.217096,151.667342,Independent
 1509,Your Fuel Coniston,"136 Gladstone St, Coniston NSW 2500",-34.438605,150.883878,Westside
@@ -2650,6 +2650,7 @@ stationcode,name,address,latitude,longitude,brand
 1927,Metro Fuel Wiley Park,"618 Punchbowl Rd, Wiley Park NSW 2195",-33.916526,151.066504,Metro Fuel
 1931,7-Eleven Wallsend,"15 Minmi Road, Wallsend NSW 2287",-32.890998,151.666094,7-Eleven
 1932,7-Eleven Cessnock,"210-214 Wollombi Road, Cessnock NSW 2325",-32.83281,151.353684,7-Eleven
+1933,7-Eleven Orange,"90 Bathurst Road, Orange NSW 2800",-33.291793,149.110594,7-Eleven
 1934,7-Eleven Toukley,"287 Main Street, Toukley NSW 2263",-33.264926,151.54631,7-Eleven
 1935,Lowes Coolah,"72 Cunningham Street, Coolah NSW 2843",-31.822944,149.724462,Lowes
 1936,Lowes Cooma,"2 Sharp Street, Cooma NSW 2630",-36.227985,149.135768,Lowes
@@ -2924,7 +2925,6 @@ stationcode,name,address,latitude,longitude,brand
 20184,Shell Tolland,"229 BOURKE ST, TOLLAND NSW 2650",-35.14286249,147.35141795,Shell
 20185,PEARL LITHGOW,"1106 GREAT WESTERN HWY, BOWENFELS NSW 2790",-33.48425726,150.13486967,Pearl Energy
 20186,BP West Pymble,"45 YANKO RD, WEST PYMBLE NSW 2073",-33.76207925,151.12852545,BP
-20187,Metro Petroleum Kahibah,"93A WALLSEND ST, KAHIBAH NSW 2290",-32.96324988,151.70996498,Metro Fuel
 20188,PEARL ENERGY BUNGENDORE,"42 MALBON ST, BUNGENDORE NSW 2621",-35.2561968,149.44263135,Pearl Energy
 20189,Metro Tuggerawong,"2 CADONIA RD, TUGGERAWONG NSW 2259",-33.28061881,151.48044183,Metro Fuel
 20190,Riverview Servo,"595 OCEAN DR, NORTH HAVEN NSW 2443",-31.64041273,152.8155255,Independent
@@ -3253,6 +3253,7 @@ stationcode,name,address,latitude,longitude,brand
 20951,Metro Prestons,"14 BERNERA RD, PRESTONS NSW 2170",-33.93576994,150.86926728,Metro Fuel
 20952,Boland Petroleum Independent (Graincorp Site) (Self Serve),Bullus Drive Moree NSW 2400,-29.493912,149.855055,Ampol
 20953,Nicholson Petroleum Forbes,"11-13 RANKIN ST, FORBES NSW 2871",-33.38231865,148.01084854,Independent
+20954,Mobil 1 Carlingford Car Care (Unmanned),486 North Rocks Road Carlingford NSW 2118,-33.765044,151.057905,Mobil 1 Carlingford Car Care
 20955,TRANSWEST TENTERFIELD,"154-162 HIGH ST,  NSW 2372 TENTERFIELD NSW 2372",-29.053501423916,152.021099594142,Transwest Fuels
 20956,Transwest Armidale,1 Shand Drive Armidale NSW 2350,-30.53002667,151.61910624,Transwest Fuels
 20957,Metro Petroleum Lansvale,"115-119 Hume Hwy, Lansvale NSW 2166",-33.893737,150.95879,Metro Fuel
@@ -3307,3 +3308,4 @@ stationcode,name,address,latitude,longitude,brand
 21007,SolarHub HQ Mitchell AC Charger,"UNIT 2 157 FLEMINGTON RD, MITCHELL ACT 2911",-35.21799878,149.14484069,Solar Hub Charge
 21008,Mobil Lake Cargelligo,"44 FOSTER ST, LAKE CARGELLIGO NSW 2672",-33.29925795,146.37007802,Mobil
 21010,BP Tullamore,"23 CARDIGAN ST, TULLAMORE NSW 2874",-32.63284404,147.56447685,BP
+21011,OTR Yass,"1 Yass Valley Way, YASS NSW 2582",-34.807638,148.880369,Shell
