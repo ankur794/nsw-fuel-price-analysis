@@ -210,6 +210,7 @@ stationcode,name,address,latitude,longitude,brand
 17116,Mobil Narrandera,"74 Whitton St, NARRANDERA NSW 2700",-34.7413487,146.5557829,Mobil
 17117,JONES PANELBEATING,"72 Bolaro St, DUNEDOO NSW 2844",-32.016523,149.3950546,Independent
 17119,7-Eleven Camperdown,"198 Parramatta Rd, CAMPERDOWN NSW 2050",-33.886973,151.174134,7-Eleven
+17120,7-Eleven McGraths Hill,"142 Windsor Rd, MCGRATHS HILL NSW 2756",-33.6168487,150.8341844,7-Eleven
 17121,7-Eleven Paddington,"Cnr Oxford St & Greens Rd, PADDINGTON NSW 2021",-33.883242,151.220641,7-Eleven
 17122,7-Eleven Woolooware,"192-198 The Kingsway, WOOLOOWARE NSW 2230",-34.046318,151.133545,7-Eleven
 17123,7-Eleven Dapto,"125-127 Princes Hwy, DAPTO NSW 2530",-34.4987718,150.7914054,7-Eleven
@@ -1992,6 +1993,7 @@ stationcode,name,address,latitude,longitude,brand
 444,United Petroleum Empire Bay,"306 Empire Drive, Empire Bay NSW 2257",-33.508093,151.371826,United
 445,United Petroleum Mullaway,"2910 Pacific Highway, Mullaway NSW 2456",-30.076754,153.188681,United
 446,Shell Reddy Express Albion Park,"252 Princes Highway, Albion Park NSW 2527",-34.567663,150.802234,Reddy Express
+447,Shell Reddy Express Randwick Frenchmans,"Frenchmans Rd & Clovelly Rd, Randwick NSW 2031",-33.908364,151.247674,Reddy Express
 449,United Petroleum Woolgoolga,"58 Clarence Street, Woolgoolga NSW 2456",-30.11037,153.190835,United
 451,United Petroleum Freemans Waterhole,"971 Freemans Drive, Freemans Waterhole NSW 2323",-32.98429,151.485259,United
 453,United Glen Innes,"Corner of New England Highway & Grafton Street, Glen Innes NSW 2370",-29.727143,151.740543,United
@@ -2148,6 +2150,7 @@ stationcode,name,address,latitude,longitude,brand
 661,Ampol Foodary Redfern,"475 Cleveland St, Redfern NSW 2016",-33.892242,151.216086,Ampol
 662,EG Ampol Brookvale,"756 Pittwater Rd (Cnr West St), Brookvale NSW 2100",-33.761653,151.276273,EG Ampol
 663,EG Ampol Turramurra,"1233 Pacific Highway, Turramurra NSW 2074",-33.73316,151.131317,EG Ampol
+664,EG Ampol Newport,"348 Barrenjoey Road, Newport NSW 2106",-33.655608,151.320225,EG Ampol
 665,EG Ampol Gloucester,"115-115 Church Street, Gloucester NSW 2422",-32.010063,151.958133,EG Ampol
 667,EG Ampol Lithgow,"41 Lithgow Street (Cnr Mort Street), Lithgow NSW 2790",-33.483221,150.15319,EG Ampol
 668,Shell Reddy Express Dapto,"152-158 Princes Hwy, Dapto NSW 2530",-34.496178,150.792324,Reddy Express
@@ -2197,7 +2200,6 @@ stationcode,name,address,latitude,longitude,brand
 818,Ampol Tamworth,"47 Plain St, Tamworth NSW 2340",-31.086309,150.915114,Ampol
 819,Ampol Foodary Gosford West (East Bound),"69-71 Pacific Highway, Gosford West NSW 2250",-33.427346,151.321314,Ampol Foodary
 824,Shell Reddy Express Lidcombe,"18 Parramatta Road, Lidcombe NSW 2141",-33.853927,151.059248,Reddy Express
-833,Ampol Foodary Pendle Hill,"602-606 Great Western Hwy, Pendle Hill NSW 2145",-33.808324,150.942036,Ampol Foodary
 834,Ampol Foodary North Ryde,"41-43 Epping Rd Cnr Wicks Rd, North Ryde NSW 2113",-33.79145,151.131185,Ampol Foodary
 846,Shell Reddy Express Muswellbrook,"148 Bridge Street (Cnr Hill St), Muswellbrook NSW 2333",-32.261251,150.889162,Reddy Express
 848,Ampol Foodary Menai,"Menai Rd Cnr Carter Rd, Menai NSW 2234",-34.016776,151.012339,Ampol Foodary
