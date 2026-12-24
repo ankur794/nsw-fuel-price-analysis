@@ -66,6 +66,7 @@ stationcode,name,address,latitude,longitude,brand
 2319,Metro Fuel Ulladulla,"74 Princess Highway, ULLADULLA NSW 2539",-35.350742,150.475984,Metro Fuel
 2322,Ampol Foodary Werrington,"Dunheved Road, WERRINGTON NSW 2747",-33.745821,150.741051,Ampol Foodary
 2324,Shell Oberon,"1 Horace St, OBERON NSW 2787",-33.698365,149.859187,Shell
+2326,Sussex Inlet Service Station,"1 Jacobs Dr, SUSSEX INLET NSW 2540",-35.158315,150.584045,Budget
 2331,BP Penshurst,"494 Forest Rd, PENSHURST NSW 2222",-33.96333,151.090139,BP
 2336,Ampol Foodary Dural,"917-923 Old Northern Rd, DURAL NSW 2158",-33.68313,151.028749,Ampol Foodary
 2337,Ampol Foodary Cherrybrook,"67 Shepherds Dr, CHERRYBROOK NSW 2126",-33.720696,151.045165,Ampol Foodary
@@ -391,7 +392,6 @@ stationcode,name,address,latitude,longitude,brand
 18086,Octane Plus Fuels,"444 West Botany Street, ROCKDALE NSW 2216",-33.9599094,151.1457386,Octane Plus Fuels
 18088,Fuel Canowindra,"43 Ferguson Street, CANOWINDRA NSW 2804",-33.562072,148.665825,Independent
 18090,Ampol Foodary Brownsville,"342 Kanahooka Road, BROWNSVILLE NSW 2530",-34.4859351,150.8064561,Ampol Foodary
-18092,BP St Marys (Forrester Road),"120-128 Forrester Road, ST MARYS NSW 2760",-33.755235,150.7752883,BP
 18094,Lowes Petroleum Gunnedah OPT,"1 Law Close, GUNNEDAH NSW 2380",-30.9646489,150.2327987,Lowes
 18097,Mobil Tamworth,"246 Goonoo Goonoo Road, SOUTH TAMWORTH NSW 2340",-31.1096184,150.9235708,Mobil
 18098,Ampol Heatherbrae,"2283 Pacific Highway, 2283 Pacific Highway, HEATHERBRAE NSW 2324",-32.7879315,151.7270982,Ampol
@@ -1819,6 +1819,7 @@ stationcode,name,address,latitude,longitude,brand
 207,7-Eleven Bonnyrigg,"140 Edensor & Bibbys Roads, Bonnyrigg NSW 2177",-33.884086,150.892033,7-Eleven
 208,7-Eleven Burwood,"Cnr Parramatta & Shaftsbury Rds, Burwood NSW 2134",-33.869406,151.108603,7-Eleven
 209,7-Eleven Campbelltown,"96 Queen & Broughton Streets, Campbelltown NSW 2560",-34.06362,150.817014,7-Eleven
+211,7-Eleven West Pennant Hills,"552 Pennant Hills Road, West Pennant Hills NSW 2125",-33.74687,151.050803,7-Eleven
 212,7-Eleven Colyton,"104 Great Western Highway & Bennett Road, Colyton NSW 2760",-33.775081,150.793593,7-Eleven
 215,7-Eleven Croydon Park,"342 Georges River Road & Burwood Road, Croydon Park NSW 2133",-33.897617,151.099796,7-Eleven
 217,7-Eleven Dee Why,"940 Pittwater Road & Hawkesbury Avenue, Dee Why NSW 2099",-33.749095,151.290234,7-Eleven
@@ -3306,3 +3307,4 @@ stationcode,name,address,latitude,longitude,brand
 21010,BP Tullamore,"23 CARDIGAN ST, TULLAMORE NSW 2874",-32.63284404,147.56447685,BP
 21011,OTR Yass,"1 Yass Valley Way, YASS NSW 2582",-34.807638,148.880369,Shell
 21012,Astron Yagoona Pie Face,"100 ROOKWOOD RD, YAGOONA NSW 2199",-33.89929301,151.03686165,ASTRON
+21013,BP St Marys (Forrester Rd),"120-128 FORRESTER RD, ST MARYS NSW 2760",-33.75523499,150.77528838,BP
