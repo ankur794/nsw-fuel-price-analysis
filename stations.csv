@@ -510,7 +510,6 @@ stationcode,name,address,latitude,longitude,brand
 18306,Shell Reddy Express Beresfield,"93 WEAKLEYS DR, BERESFIELD NSW 2322",-32.80102,151.63511,Reddy Express
 18308,DENI PETROLEUM,"90 DAVIDSON ST, DENILIQUIN NSW 2710",-35.5266679,144.975378,Independent
 18310,Mobil Appin,"136 APPIN RD, APPIN NSW 2560",-34.1951669,150.7899791,Mobil
-18311,U-Go Yamba (Self- serve),"22 TREELANDS DR, YAMBA NSW 2464",-29.42700427,153.32792213,U-Go
 18312,South Kempsey Local Servo,"22 CARRI ST, SOUTH KEMPSEY NSW 2440",-31.0914628,152.8369875,Liberty
 18313,Pearl Energy Mittagong Bowral Rd,"65 BOWRAL RD, MITTAGONG NSW 2575",-34.4524291,150.4380813,Pearl Energy
 18314,BP Oberon Truckstop,"24 ALBION ST, OBERON NSW 2787",-33.6987458,149.8599695,BP
@@ -2201,6 +2200,7 @@ stationcode,name,address,latitude,longitude,brand
 818,Ampol Tamworth,"47 Plain St, Tamworth NSW 2340",-31.086309,150.915114,Ampol
 819,Ampol Foodary Gosford West (East Bound),"69-71 Pacific Highway, Gosford West NSW 2250",-33.427346,151.321314,Ampol Foodary
 824,Shell Reddy Express Lidcombe,"18 Parramatta Road, Lidcombe NSW 2141",-33.853927,151.059248,Reddy Express
+833,Ampol Foodary Pendle Hill,"602-606 Great Western Hwy, Pendle Hill NSW 2145",-33.808324,150.942036,Ampol Foodary
 834,Ampol Foodary North Ryde,"41-43 Epping Rd Cnr Wicks Rd, North Ryde NSW 2113",-33.79145,151.131185,Ampol Foodary
 846,Shell Reddy Express Muswellbrook,"148 Bridge Street (Cnr Hill St), Muswellbrook NSW 2333",-32.261251,150.889162,Reddy Express
 848,Ampol Foodary Menai,"Menai Rd Cnr Carter Rd, Menai NSW 2234",-34.016776,151.012339,Ampol Foodary
@@ -2433,7 +2433,6 @@ stationcode,name,address,latitude,longitude,brand
 1435,BP Quakers Hill,"450 Quakers Hill Pkw, Quakers Hill NSW 2763",-33.729972,150.902371,BP
 1442,Shell Suffolk Park,"207 Broken Head Road, Suffolk Park NSW 2481",-28.68797,153.608247,Shell
 1444,SPEEDWAY BEACON HILL.,"214 Warringah Road, Beacon Hill NSW 2100",-33.752572,151.25491,Speedway
-1447,Independent Goulburn,"Corner Ross & Queen Street, GOULBURN NSW 2580",-34.726148,149.741115,EBM Ampol
 1453,BP Hastings Point,"1 Coast Road, Hastings Point NSW 2489",-28.356035,153.573286,BP
 1454,TASCO Albury North St,"127 North Street, Albury NSW 2640",-36.070464,146.94411,Ampol
 1455,TASCO Balranald Market St,"99 Market Street, Balranald NSW 2715",-34.63953,143.563591,Caltex
@@ -2705,6 +2704,7 @@ stationcode,name,address,latitude,longitude,brand
 2022,Caltex Horsley Park,"1766 Horsley Drive, Horsley Park NSW 2175",-33.841623,150.853448,Caltex
 2023,Shell Crabbes Creek,"24-28 Crabbes Creek, Crabbes Creek NSW 2483",-28.4563135,153.4960866,Shell
 2024,Speedway Woodpark,"32-36 Woodpark Rd, WOODPARK NSW 2164",-33.8410479,150.9633347,Speedway
+2025,Ampol Foodary Mcdougalls Hill,"4949 New England Hwy, McDougalls Hill NSW 2330",-32.54549,151.149261,Ampol Foodary
 2026,Speedway Haberfield,"273 Parramatta Rd, Haberfield NSW 2045",-33.875166,151.128637,Speedway
 2041,Liberty Lismore,"113 Union st, Lismore NSW 2480",-28.8103154,153.2656951,Liberty
 2043,Independent Bellingen,"995 Waterfall Way, Bellingen NSW 2454",-30.459187,152.916301,Independent
