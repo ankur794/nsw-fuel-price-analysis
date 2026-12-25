@@ -283,6 +283,7 @@ stationcode,name,address,latitude,longitude,brand
 17301,Ampol Foodary Forster,"16-18 Lake St, FORSTER NSW 2428",-32.1830691,152.5162479,Ampol Foodary
 17305,Ampol Foodary Barrack Heights,"332-336 Shellharbour Rd, BARRACK HEIGHTS NSW 2528",-34.5648919,150.8597784,Ampol Foodary
 17306,Ampol South Albury,"609 Hovell St, SOUTH ALBURY NSW 2640",-36.0870453,146.9100188,Ampol
+17310,Ampol Foodary St Ives North,"363 Mona Vale Road, ST IVES NORTH NSW 2075",-33.716381,151.173316,Ampol Foodary
 17311,Oilplus Daroobalgie (Bulk Service Depot),"Lot 127 Lot 127 Back Yamma Rd, Daroobalgie NSW 2870",-33.32314,148.07285,Independent
 17316,Woodham Petroleum Collarenebri,"36-40 Wilson St, COLLARENEBRI NSW 2833",-29.5439722,148.5763508,Woodham Petroleum
 17313,Woodham Petroleum Hermidale,"Lot 1 Quanda St, HERMIDALE NSW 2831",-31.532819,146.730229,Woodham Petroleum
@@ -2128,6 +2129,7 @@ stationcode,name,address,latitude,longitude,brand
 661,Ampol Foodary Redfern,"475 Cleveland St, Redfern NSW 2016",-33.892242,151.216086,Ampol
 662,EG Ampol Brookvale,"756 Pittwater Rd (Cnr West St), Brookvale NSW 2100",-33.761653,151.276273,EG Ampol
 663,EG Ampol Turramurra,"1233 Pacific Highway, Turramurra NSW 2074",-33.73316,151.131317,EG Ampol
+664,EG Ampol Newport,"348 Barrenjoey Road, Newport NSW 2106",-33.655608,151.320225,EG Ampol
 665,EG Ampol Gloucester,"115-115 Church Street, Gloucester NSW 2422",-32.010063,151.958133,EG Ampol
 667,EG Ampol Lithgow,"41 Lithgow Street (Cnr Mort Street), Lithgow NSW 2790",-33.483221,150.15319,EG Ampol
 668,Shell Reddy Express Dapto,"152-158 Princes Hwy, Dapto NSW 2530",-34.496178,150.792324,Reddy Express
@@ -2323,6 +2325,7 @@ stationcode,name,address,latitude,longitude,brand
 1239,Metro Marrickville,"103 SYDENHAM RD, MARRICKVILLE NSW 2204",-33.9101974,151.163393,Metro Fuel
 1240,Metro St Andrews,"72 Stranraer Drive, St Andrews NSW 2566",-34.028954,150.827947,Metro Fuel
 1242,Speedway Smithfield,"26-28 Smithfield Road, SMITHFIELD NSW 2164",-33.8514799,150.9429309,Speedway
+1243,Metro Castle Cove,"327 Eastern Valley Way, Castle Cove NSW 2069",-33.784861,151.201044,Metro Fuel
 1251,Shell Urunga,"63 Pacific Hwy, Urunga NSW 2455",-30.502112,153.012408,Shell
 1253,Shell Orange (Unmanned),"34-38 Peisley Street, Orange NSW 2800",-33.295291,149.10178,Shell
 1255,BP Nambucca Heads,"50-54 Riverside Drive, Nambucca Heads NSW 2448",-30.652195,152.991497,BP
