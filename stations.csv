@@ -283,7 +283,6 @@ stationcode,name,address,latitude,longitude,brand
 17301,Ampol Foodary Forster,"16-18 Lake St, FORSTER NSW 2428",-32.1830691,152.5162479,Ampol Foodary
 17305,Ampol Foodary Barrack Heights,"332-336 Shellharbour Rd, BARRACK HEIGHTS NSW 2528",-34.5648919,150.8597784,Ampol Foodary
 17306,Ampol South Albury,"609 Hovell St, SOUTH ALBURY NSW 2640",-36.0870453,146.9100188,Ampol
-17310,Ampol Foodary St Ives North,"363 Mona Vale Road, ST IVES NORTH NSW 2075",-33.716381,151.173316,Ampol Foodary
 17311,Oilplus Daroobalgie (Bulk Service Depot),"Lot 127 Lot 127 Back Yamma Rd, Daroobalgie NSW 2870",-33.32314,148.07285,Independent
 17316,Woodham Petroleum Collarenebri,"36-40 Wilson St, COLLARENEBRI NSW 2833",-29.5439722,148.5763508,Woodham Petroleum
 17313,Woodham Petroleum Hermidale,"Lot 1 Quanda St, HERMIDALE NSW 2831",-31.532819,146.730229,Woodham Petroleum
@@ -509,6 +508,7 @@ stationcode,name,address,latitude,longitude,brand
 18306,Shell Reddy Express Beresfield,"93 WEAKLEYS DR, BERESFIELD NSW 2322",-32.80102,151.63511,Reddy Express
 18308,DENI PETROLEUM,"90 DAVIDSON ST, DENILIQUIN NSW 2710",-35.5266679,144.975378,Independent
 18310,Mobil Appin,"136 APPIN RD, APPIN NSW 2560",-34.1951669,150.7899791,Mobil
+18311,U-Go Yamba (Self- serve),"22 TREELANDS DR, YAMBA NSW 2464",-29.42700427,153.32792213,U-Go
 18312,South Kempsey Local Servo,"22 CARRI ST, SOUTH KEMPSEY NSW 2440",-31.0914628,152.8369875,Liberty
 18313,Pearl Energy Mittagong Bowral Rd,"65 BOWRAL RD, MITTAGONG NSW 2575",-34.4524291,150.4380813,Pearl Energy
 18314,BP Oberon Truckstop,"24 ALBION ST, OBERON NSW 2787",-33.6987458,149.8599695,BP
@@ -1843,8 +1843,6 @@ stationcode,name,address,latitude,longitude,brand
 241,7-Eleven Plumpton,"291 Rooty Hill Road North, Plumpton NSW 2761",-33.753565,150.840322,7-Eleven
 243,7-Eleven Kirrawee,"529-531 Princes Highway & Bath Road, Kirrawee NSW 2232",-34.031465,151.076694,7-Eleven
 244,7-Eleven Kirrawee,"542 Princes Highway, Kirrawee NSW 2232",-34.032382,151.075805,7-Eleven
-246,7-Eleven Lambton,"21 Croudace & De Vitre Streets, Lambton NSW 2299",-32.910413,151.705176,7-Eleven
-248,7-Eleven New Lambton,"289 - 291 Turton Road & Young Street, New Lambton NSW 2305",-32.917854,151.724357,7-Eleven
 249,7-Eleven Lansvale South,"44 Hume Highway & Knight Street, Lansvale South NSW 2166",-33.891605,150.964966,7-Eleven
 250,7-Eleven Lindfield,"238 Pacific Highway, Lindfield NSW 2070",-33.778889,151.168902,7-Eleven
 251,7-Eleven Liverpool,"95 Elizabeth Drive (Corner Park Road), Liverpool NSW 2170",-33.918366,150.916008,7-Eleven
@@ -2003,7 +2001,6 @@ stationcode,name,address,latitude,longitude,brand
 461,United Petroleum Lethbridge Park,"400 Luxford Road, Lethbridge Park NSW 2770",-33.736744,150.798353,United
 463,United Petroleum Maitland,"Les Darcy Drive, Maitland NSW 2320",-32.7416,151.560269,United
 464,United Petroleum East Maitland,"250 Newcastle Road, East Maitland NSW 2323",-32.75227715,151.5868992,United
-466,United Petroleum Mayfield,"40 Industrial Drive, Mayfield NSW 2304",-32.897243,151.751809,United
 467,United Petroleum Medlow Bath,"90-92 Great Western Highway, Medlow Bath NSW 2780",-33.678602,150.282314,United
 468,United Petroleum Merewether,"Cnr Patrick & Watkins Streets, Merewether NSW 2291",-32.940932,151.75926,United
 469,Shell Reddy Express Maroubra,"959-961 Anzac Pde, Maroubra NSW 2035",-33.949944,151.24071,Reddy Express
@@ -2131,12 +2128,10 @@ stationcode,name,address,latitude,longitude,brand
 661,Ampol Foodary Redfern,"475 Cleveland St, Redfern NSW 2016",-33.892242,151.216086,Ampol
 662,EG Ampol Brookvale,"756 Pittwater Rd (Cnr West St), Brookvale NSW 2100",-33.761653,151.276273,EG Ampol
 663,EG Ampol Turramurra,"1233 Pacific Highway, Turramurra NSW 2074",-33.73316,151.131317,EG Ampol
-664,EG Ampol Newport,"348 Barrenjoey Road, Newport NSW 2106",-33.655608,151.320225,EG Ampol
 665,EG Ampol Gloucester,"115-115 Church Street, Gloucester NSW 2422",-32.010063,151.958133,EG Ampol
 667,EG Ampol Lithgow,"41 Lithgow Street (Cnr Mort Street), Lithgow NSW 2790",-33.483221,150.15319,EG Ampol
 668,Shell Reddy Express Dapto,"152-158 Princes Hwy, Dapto NSW 2530",-34.496178,150.792324,Reddy Express
 669,Shell Reddy Express Forestville,"665-671 Warringah Rd (Cnr Cook St), Forestville NSW 2087",-33.76068,151.218168,Reddy Express
-670,EG Ampol Fairy Meadow,"47 Princes Highway, Fairy Meadow NSW 2519",-34.393972,150.892534,EG Ampol
 671,EG Ampol Batemans Bay,"27 Vesper Street (Cnr Princes Hwy & Guy St), Batemans Bay NSW 2536",-35.712184,150.174188,EG Ampol
 672,EG Ampol Hoxton Park,"490 Cowpasture Road, Hoxton Park NSW 2171",-33.915883,150.854738,EG Ampol
 673,Ampol Foodary Marrickville,"490 Illawarra Road (Cnr Hill Street), Marrickville NSW 2204",-33.918487,151.146002,Ampol
@@ -2328,7 +2323,6 @@ stationcode,name,address,latitude,longitude,brand
 1239,Metro Marrickville,"103 SYDENHAM RD, MARRICKVILLE NSW 2204",-33.9101974,151.163393,Metro Fuel
 1240,Metro St Andrews,"72 Stranraer Drive, St Andrews NSW 2566",-34.028954,150.827947,Metro Fuel
 1242,Speedway Smithfield,"26-28 Smithfield Road, SMITHFIELD NSW 2164",-33.8514799,150.9429309,Speedway
-1243,Metro Castle Cove,"327 Eastern Valley Way, Castle Cove NSW 2069",-33.784861,151.201044,Metro Fuel
 1251,Shell Urunga,"63 Pacific Hwy, Urunga NSW 2455",-30.502112,153.012408,Shell
 1253,Shell Orange (Unmanned),"34-38 Peisley Street, Orange NSW 2800",-33.295291,149.10178,Shell
 1255,BP Nambucca Heads,"50-54 Riverside Drive, Nambucca Heads NSW 2448",-30.652195,152.991497,BP
