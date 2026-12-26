@@ -143,7 +143,6 @@ stationcode,name,address,latitude,longitude,brand
 2497,Shell Goonellabah,"753 Ballina Road, GOONELLABAH NSW 2480",-28.8133873,153.3391471,Shell
 2498,Shell Wollongbar,"1185 Bruxner Hwy, WOLLONGBAR NSW 2477",-28.815548,153.403428,Shell
 2499,SHELL WINGHAM SERVO,"24 Murray Road, WINGHAM NSW 2429",-31.8686868,152.3620177,Shell
-2500,7-Eleven Kanwal,"207-209 Wallarah Rd, KANWAL NSW 2259",-33.2528645,151.4931737,7-Eleven
 2502,Andys Garage Bray Park,"46-48 Kyogle Rd, BRAY PARK NSW 2484",-28.340999,153.374884,Independent
 2503,BP Ulladulla,"153 Princess Highway, ULLADULLA NSW 2539",-35.362843,150.47273,BP
 2603,Ampol Foodary Hamilton,"59-63 Tudor Street, HAMILTON NSW 2303",-32.924642,151.751357,Ampol Foodary
@@ -1844,6 +1843,7 @@ stationcode,name,address,latitude,longitude,brand
 241,7-Eleven Plumpton,"291 Rooty Hill Road North, Plumpton NSW 2761",-33.753565,150.840322,7-Eleven
 243,7-Eleven Kirrawee,"529-531 Princes Highway & Bath Road, Kirrawee NSW 2232",-34.031465,151.076694,7-Eleven
 244,7-Eleven Kirrawee,"542 Princes Highway, Kirrawee NSW 2232",-34.032382,151.075805,7-Eleven
+248,7-Eleven New Lambton,"289 - 291 Turton Road & Young Street, New Lambton NSW 2305",-32.917854,151.724357,7-Eleven
 249,7-Eleven Lansvale South,"44 Hume Highway & Knight Street, Lansvale South NSW 2166",-33.891605,150.964966,7-Eleven
 250,7-Eleven Lindfield,"238 Pacific Highway, Lindfield NSW 2070",-33.778889,151.168902,7-Eleven
 251,7-Eleven Liverpool,"95 Elizabeth Drive (Corner Park Road), Liverpool NSW 2170",-33.918366,150.916008,7-Eleven
@@ -2246,7 +2246,6 @@ stationcode,name,address,latitude,longitude,brand
 1014,Caltex Kempsey South,"629 Pacific Highway, KEMPSEY SOUTH NSW 2440",-31.128501,152.828608,Caltex
 1020,Metro Fuel Young,"186 Nasmyth St, Young NSW 2594",-34.309721,148.291245,Metro Fuel
 1025,Uncle Clarries,"2 Oxley Highway, Ravenswood NSW 2824",-31.69678,147.8403,Independent
-1026,Warren Fuels Liberty,"1 Coonamble Road (Warren Fuels), Warren NSW 2824",-31.69537,147.840414,Liberty
 1030,Independent Bonny Hills,"923 Ocean Drive, Bonny Hills NSW 2445",-31.590728,152.8393,Independent
 1032,Independent Marrickville,"73-81 Marrickville Road, Marrickville NSW 2204",-33.913163,151.162094,Independent
 1036,BP Tomingley,"Newell Highway, Tomingley NSW 2869",-32.569354,148.221733,BP
