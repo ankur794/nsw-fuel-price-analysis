@@ -70,7 +70,6 @@ stationcode,name,address,latitude,longitude,brand
 2331,BP Penshurst,"494 Forest Rd, PENSHURST NSW 2222",-33.96333,151.090139,BP
 2336,Ampol Foodary Dural,"917-923 Old Northern Rd, DURAL NSW 2158",-33.68313,151.028749,Ampol Foodary
 2337,Ampol Foodary Cherrybrook,"67 Shepherds Dr, CHERRYBROOK NSW 2126",-33.720696,151.045165,Ampol Foodary
-2338,Ampol Foodary Ermington,"560-562 Victoria Road, ERMINGTON NSW 2115",-33.81396,151.054799,Ampol Foodary
 2341,Pearl Energy Clarendon,"244 Hawkesbury Valley Way, CLARENDON NSW 2756",-33.60837,150.789218,Pearl Energy
 2342,Ampol Foodary Revesby,"181 The River Rd, REVESBY NSW 2212",-33.955843,151.017295,Ampol Foodary
 2346,Fuel Plus Harrington,"85 Beach St, HARRINGTON NSW 2427",-31.871649,152.682515,Independent
@@ -184,6 +183,7 @@ stationcode,name,address,latitude,longitude,brand
 16884,Independent Berridale,"68 Jindabyne Rd, BERRIDALE NSW 2628",-36.3654151,148.8270027,Independent
 16887,U-Go Taren Point,"114 Taren Point Rd, TAREN POINT NSW 2229",-34.0206558,151.1218918,U-Go
 16890,Ampol Foodary Gilgandra,"6425 Newell Hwy, GILGANDRA NSW 2827",-31.7254443,148.6527967,Ampol Foodary
+16896,Lowes Petroleum Service,"13 Midkin St, GARAH NSW 2405",-29.0739201,149.6336136,Lowes
 16898,Ampol Foodary Mudgee,"114-118 Church St, MUDGEE NSW 2850",-32.5942803,149.5876199,Ampol Foodary
 16899,Transwest Fuels,"50e Fitzroy St, WALCHA NSW 2354",-30.9860216,151.5961045,Transwest Fuels
 16900,TASCO Wentworth,"17 Sandwych St, WENTWORTH NSW 2648",-34.1067925,141.917973,Ampol
@@ -738,6 +738,7 @@ stationcode,name,address,latitude,longitude,brand
 19072,BP Anna Bay,"133 GAN GAN RD, ANNA BAY NSW 2316",-32.7775517,152.0840681,BP
 19075,Ampol Ashford,"27 DUFF ST, ASHFORD NSW 2361",-29.3234058,151.0951888,Ampol
 19074,BP BRINGELLY,"657 THE NORTHERN ROAD, BRINGELLY NSW 2556",-33.9863383,150.7288013,BP
+19077,BP Coffs Harbour South,"380 PACIFIC HWY, NORTH BOAMBEE VALLEY NSW 2450",-30.3183433,153.089242,BP
 19633,BP Cardiff,"328 MAIN RD, CARDIFF NSW 2285",-32.9379273,151.6569241,BP
 19634,Westside Narrabri,"35 COOMA RD, NARRABRI NSW 2390",-30.3378492,149.7669674,Shell
 19635,Dunedoo Shell,"21 CAIGAN ST, DUNEDOO NSW 2844",-32.0165405,149.3882117,Shell
@@ -2080,7 +2081,6 @@ stationcode,name,address,latitude,longitude,brand
 566,EG Ampol Gunnedah,"18-22 Tempest Street, Gunnedah NSW 2380",-30.976233,150.248262,EG Ampol
 568,EG Ampol Blacktown,"41 - 43 Third Avenue, Blacktown NSW 2148",-33.76467,150.908728,EG Ampol
 569,Shell Reddy Express West Ryde,"1032-1036 Victoria Rd, West Ryde NSW 2114",-33.807472,151.085203,Reddy Express
-571,Ampol Albion Park,"Cnr Russell & Terry Street, Albion Park NSW 2527",-34.572038,150.775133,Ampol
 572,EG Ampol Parkes,"78 Currajong St (Cnr Bushman Street), Parkes NSW 2870",-33.133565,148.175244,EG Ampol
 573,EG Ampol Tamworth,"119 Bridge Street (Cnr Belmore St), Tamworth NSW 2340",-31.093607,150.916778,EG Ampol
 575,EG Ampol Nowra,"58 North Street, Nowra NSW 2541",-34.872606,150.601471,EG Ampol
@@ -3045,6 +3045,7 @@ stationcode,name,address,latitude,longitude,brand
 20576,Mobil Murrurundi,"3-7 MAYNE ST, MURRURUNDI NSW 2338",-31.76582279,150.84270369,Mobil
 20577,AUS Petroleum Harden,"96 ALBURY ST, HARDEN NSW 2587",-34.55526936,148.36911111,AUS Petroleum
 20578,Pearl Energy Edgeworth,"736 MAIN RD, EDGEWORTH NSW 2285",-32.92441562,151.62056873,Pearl Energy
+20579,AMPOL MULWALA,"78 MCCARTHY ST, MULWALA NSW 2647",-35.97076789,146.00629725,Ampol
 20580,WL & CJ Medway Dalton Garage,"36 GUNNING ST, DALTON NSW 2581",-34.72205075,149.18058976,Metro Fuel
 20581,Moruya Ag Horse & Pet,"95 CAMPBELL ST, MORUYA NSW 2537",-35.91280283,150.08195489,Ampol
 20582,Evie Networks,10 MOUAT ST LYNEHAM ACT 2602,-35.2477966186362,149.132756274787,Evie Networks
