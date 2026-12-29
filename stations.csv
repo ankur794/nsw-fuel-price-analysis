@@ -70,6 +70,7 @@ stationcode,name,address,latitude,longitude,brand
 2331,BP Penshurst,"494 Forest Rd, PENSHURST NSW 2222",-33.96333,151.090139,BP
 2336,Ampol Foodary Dural,"917-923 Old Northern Rd, DURAL NSW 2158",-33.68313,151.028749,Ampol Foodary
 2337,Ampol Foodary Cherrybrook,"67 Shepherds Dr, CHERRYBROOK NSW 2126",-33.720696,151.045165,Ampol Foodary
+2338,Ampol Foodary Ermington,"560-562 Victoria Road, ERMINGTON NSW 2115",-33.81396,151.054799,Ampol Foodary
 2341,Pearl Energy Clarendon,"244 Hawkesbury Valley Way, CLARENDON NSW 2756",-33.60837,150.789218,Pearl Energy
 2342,Ampol Foodary Revesby,"181 The River Rd, REVESBY NSW 2212",-33.955843,151.017295,Ampol Foodary
 2346,Fuel Plus Harrington,"85 Beach St, HARRINGTON NSW 2427",-31.871649,152.682515,Independent
@@ -588,6 +589,7 @@ stationcode,name,address,latitude,longitude,brand
 18494,Mobil Junee,"33 SEIGNIOR ST, JUNEE NSW 2663",-34.8703048,147.582397,Mobil
 18497,Pearl Energy Mona Vale,"79 BARRENJOEY RD, MONA VALE NSW 2103",-33.67417445,151.31023529,Pearl Energy
 18500,Ampol Finley Diesel Stop,"Cnr Newell Hwy & Rice Mill Rd, Finley NSW 2713",-35.62821,145.58296,Ampol
+18504,Liberty Coonabarbran,"51 CHARLES ST, COONABARABRAN NSW 2357",-31.27159723,149.27963702,Liberty
 18506,Ampol Griffith,"2-4 MACKAY AV, GRIFFITH NSW 2680",-34.2908767,146.0630818,Ampol
 18511,METRO ROADHOUSE COOMA,"556 SNOWY MOUNTAINS HWY, DAIRYMANS PLAINS NSW 2630",-36.24036705,149.06557231,Metro Fuel
 18514,Shell Lane Cove,"254 BURNS BAY RD, LANE COVE NSW 2066",-33.8171912,151.1518756,Shell
@@ -2081,6 +2083,7 @@ stationcode,name,address,latitude,longitude,brand
 566,EG Ampol Gunnedah,"18-22 Tempest Street, Gunnedah NSW 2380",-30.976233,150.248262,EG Ampol
 568,EG Ampol Blacktown,"41 - 43 Third Avenue, Blacktown NSW 2148",-33.76467,150.908728,EG Ampol
 569,Shell Reddy Express West Ryde,"1032-1036 Victoria Rd, West Ryde NSW 2114",-33.807472,151.085203,Reddy Express
+571,Ampol Albion Park,"Cnr Russell & Terry Street, Albion Park NSW 2527",-34.572038,150.775133,Ampol
 572,EG Ampol Parkes,"78 Currajong St (Cnr Bushman Street), Parkes NSW 2870",-33.133565,148.175244,EG Ampol
 573,EG Ampol Tamworth,"119 Bridge Street (Cnr Belmore St), Tamworth NSW 2340",-31.093607,150.916778,EG Ampol
 575,EG Ampol Nowra,"58 North Street, Nowra NSW 2541",-34.872606,150.601471,EG Ampol
