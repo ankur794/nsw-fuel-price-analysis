@@ -123,6 +123,7 @@ stationcode,name,address,latitude,longitude,brand
 2448,BP Nambucca T/C,"2 Corkwood Rd, VALLA NSW 2448",-30.627211,152.972277,BP
 2452,Metro Yagoona,"585 Hume Hwy, YAGOONA NSW 2199",-33.906106,151.014058,Metro Fuel
 2453,United Tenterfield,"94 Rouse St, TENTERFIELD NSW 2372",-29.06241,152.017206,United
+2459,Ampol Foodary Forresters Beach,"The Entrance, FORRESTERS BEACH NSW 2260",-33.40061,151.468836,Ampol Foodary
 2460,Metro Petroleum Belmore,"442 Punchbowl Rd, BELMORE NSW 2192",-33.907933,151.076962,Metro Fuel
 2461,Metro Petroleum Cootamundra,"111 Sutton St, COOTAMUNDRA NSW 2590",-34.644482,148.024038,Metro Fuel
 2462,Metro Petroleum Heatherbrae,"206 Adelaide Street, HEATHERBRAE NSW 2324",-32.780587,151.737605,Metro Fuel
@@ -1716,7 +1717,6 @@ stationcode,name,address,latitude,longitude,brand
 78,Shell Reddy Express Ourimbah,"78 Pacific Highway (Cnr Burns Rd), Ourimbah NSW 2258",-33.346821,151.370975,Reddy Express
 79,Shell Reddy Express Coonabarabran,"2-6 Johns St, Coonabarabran NSW 2357",-31.277055,149.278375,Reddy Express
 82,Shell Reddy Express Faulconbridge,"575-581 Great Western Highway, Faulconbridge NSW 2776",-33.694145,150.537347,Reddy Express
-83,Shell Reddy Express Motto Farm,"2137 Pacific Highway, Heatherbrae NSW 2324",-32.798345,151.717716,Reddy Express
 86,Shell Reddy Express Halfway Creek,"4974 Pacific Highway (Cnr Lemon Tree Rd), Halfway Creek NSW 2460",-29.934898,153.094274,Reddy Express
 88,Shell Reddy Express Yagoona,"112 Rookwood (Cnr Brunker) Rds, Yagoona NSW 2199",-33.898673,151.037094,Reddy Express
 90,Shell Reddy Express Wollongong,"142-148 Corrimal St, Wollongong NSW 2500",-34.42874,150.898901,Reddy Express
@@ -1841,6 +1841,7 @@ stationcode,name,address,latitude,longitude,brand
 241,7-Eleven Plumpton,"291 Rooty Hill Road North, Plumpton NSW 2761",-33.753565,150.840322,7-Eleven
 243,7-Eleven Kirrawee,"529-531 Princes Highway & Bath Road, Kirrawee NSW 2232",-34.031465,151.076694,7-Eleven
 244,7-Eleven Kirrawee,"542 Princes Highway, Kirrawee NSW 2232",-34.032382,151.075805,7-Eleven
+246,7-Eleven Lambton,"21 Croudace & De Vitre Streets, Lambton NSW 2299",-32.910413,151.705176,7-Eleven
 248,7-Eleven New Lambton,"289 - 291 Turton Road & Young Street, New Lambton NSW 2305",-32.917854,151.724357,7-Eleven
 249,7-Eleven Lansvale South,"44 Hume Highway & Knight Street, Lansvale South NSW 2166",-33.891605,150.964966,7-Eleven
 250,7-Eleven Lindfield,"238 Pacific Highway, Lindfield NSW 2070",-33.778889,151.168902,7-Eleven
@@ -2245,6 +2246,7 @@ stationcode,name,address,latitude,longitude,brand
 1014,Caltex Kempsey South,"629 Pacific Highway, KEMPSEY SOUTH NSW 2440",-31.128501,152.828608,Caltex
 1020,Metro Fuel Young,"186 Nasmyth St, Young NSW 2594",-34.309721,148.291245,Metro Fuel
 1025,Uncle Clarries,"2 Oxley Highway, Ravenswood NSW 2824",-31.69678,147.8403,Independent
+1026,Warren Fuels Liberty,"1 Coonamble Road (Warren Fuels), Warren NSW 2824",-31.69537,147.840414,Liberty
 1030,Independent Bonny Hills,"923 Ocean Drive, Bonny Hills NSW 2445",-31.590728,152.8393,Independent
 1032,Independent Marrickville,"73-81 Marrickville Road, Marrickville NSW 2204",-33.913163,151.162094,Independent
 1036,BP Tomingley,"Newell Highway, Tomingley NSW 2869",-32.569354,148.221733,BP
