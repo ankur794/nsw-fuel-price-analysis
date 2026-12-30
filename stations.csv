@@ -701,6 +701,7 @@ stationcode,name,address,latitude,longitude,brand
 18666,Enhance Waratah,"51 LAMBTON RD, WARATAH NSW 2298",-32.90686006,151.71951195,Enhance
 18667,Your Fuel,"77 SANDGATE RD, BIRMINGHAM GARDENS NSW 2287",-32.8957578,151.6817711,Independent
 18668,Liberty Evans Head,"70 WOODBURN ST, EVANS HEAD NSW 2473",-29.1140871,153.4283472,Liberty
+18669,Ampol Foodary Coffs Harbour Halls Rd,Corner Pacific Hwy and Halls Road Coffs Harbour NSW 2450,-30.30597,153.101212,Ampol
 18670,Metro Petroleum Leichhardt,"127-129 MARION ST, LEICHHARDT NSW 2040",-33.88393985,151.15077923,Metro Fuel
 18672,AMPOL TALBINGO,"321 MILES FRANKLIN DR, TALBINGO NSW 2720",-35.581244,148.2972276,Ampol
 18673,BP Cundletown,"45 MAIN ST, CUNDLETOWN NSW 2430",-31.8981907,152.5177908,BP
@@ -1727,6 +1728,7 @@ stationcode,name,address,latitude,longitude,brand
 92,Shell Reddy Express Griffith,"121 Banna Avenue, Griffith NSW 2680",-34.288346,146.051293,Reddy Express
 93,Shell Reddy Express Lithgow,"Lot 1 Great Western Highway (Cnr Rydal Rd), South Bowenfels NSW 2790",-33.505897,150.123904,Reddy Express
 94,Shell Reddy Express Kotara,"93 Park Avenue, Kotara NSW 2289",-32.940904,151.708827,Reddy Express
+95,Shell Reddy Express Moree,"Balo St & Gwydir St, Moree NSW 2400",-29.461111,149.842053,Reddy Express
 96,Shell Reddy Express Goulburn,"1-3 Sowerby St, Goulburn NSW 2580",-34.772916,149.691601,Reddy Express
 99,Shell Reddy Express Taree,"59-63 Victoria Street, Taree NSW 2430",-31.910559,152.465144,Reddy Express
 100,Shell Reddy Express Wattle Grove,"115 Heathcote Rd, Wattle Grove NSW 2173",-33.946408,150.946795,Reddy Express
