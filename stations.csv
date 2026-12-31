@@ -520,6 +520,7 @@ stationcode,name,address,latitude,longitude,brand
 18320,BP CAMDEN,"12 ARGYLE ST, CAMDEN NSW 2570",-34.0535348,150.699612,BP
 18321,BP Warners Bay,"9 KING ST, WARNERS BAY NSW 2282",-32.9684297,151.6513485,BP
 18322,Ultra Harden,"379 ALBURY ST, HARDEN NSW 2587",-34.5477035,148.3459391,Ultra Petroleum
+18323,Ampol Foodary Gosford West,"283 MANNS RD, WEST GOSFORD NSW 2250",-33.4166261,151.3242562,Ampol Foodary
 18324,EG Ampol Gregory Hills,"33 VILLAGE CCT, GREGORY HILLS NSW 2557",-34.0252515,150.7766419,EG Ampol
 18325,Fuelx Lurnea,"96 HOXTON PARK RD, LURNEA NSW 2170",-33.92763595,150.90603949,Independent
 18326,Ampol Foodary Camden,"21 BARSDEN ST, CAMDEN NSW 2570",-34.0580662,150.6914307,Ampol Foodary
@@ -2102,6 +2103,7 @@ stationcode,name,address,latitude,longitude,brand
 588,EG Ampol Mount Annan,"157 Narellan Rd (Cnr Smeaton Grange Rd), Mount Annan NSW 2567",-34.046929,150.760992,EG Ampol
 589,EG Ampol Maitland,"48 Denman Street (entrance via Ken Tubman Drive), Maitland NSW 2320",-32.732209,151.551216,EG Ampol
 590,EG Ampol Liverpool,"67 Orange Grove Road, Liverpool NSW 2170",-33.907074,150.917878,EG Ampol
+591,Shell Reddy Express Thornleigh,"188-190 Pennant Hills Rd, Thornleigh NSW 2120",-33.725031,151.085021,Reddy Express
 593,EG Ampol Prestons,"2203 Camden Valley Way, PRESTONS NSW 2170",-33.9556626,150.8724366,EG Ampol
 598,EG Ampol Vineyard,"1 Woodland St, Riverstone NSW 2765",-33.65596,150.87242,EG Ampol
 599,EG Ampol Werrington,"574 Great Western Hwy, Werrington NSW 2747",-33.768334,150.75667,EG Ampol
@@ -2660,12 +2662,10 @@ stationcode,name,address,latitude,longitude,brand
 1940,Lowes Hillston,"165 Cowper Street, Hillston NSW 2675",-33.490601,145.537779,Lowes
 1941,Independent Mangoplah,"Kyeamba Street, Mangoplah NSW 2652",-35.377273,147.25443,Independent
 1943,Lowes Orange(Unmanned),"76-82 PEISLEY ST, ORANGE NSW 2800",-33.2902524,149.1027211,Lowes
-1944,Lowes Tamworth,"27-29 Gunnedah Road, Tamworth NSW 2340",-31.096477,150.905833,Lowes
 1945,Lowes Armidale,"84 Marsh Street, Armidale NSW 2350",-30.512213,151.669413,Lowes
 1946,Lowes Bellata,"Newell Highway, Bellata NSW 2397",-29.917066,149.790914,Lowes
 1947,Lowes Boggabilla,"Newell Highway, BOGGABILLA NSW 2409",-28.609732,150.35286,Lowes
 1949,Lowes Gunnedah,"14 Abbott Street, Gunnedah NSW 2380",-30.980506,150.254976,Lowes
-1950,Lowes Inverell,"208 Byron Street, Inverell NSW 2360",-29.770784,151.115517,Lowes
 1951,Lowes Moree,"65  Greenbah Road, Moree NSW 2400",-29.46144,149.822883,Lowes
 1952,Independent Weethalle,"47 Railway Street, Weethalle NSW 2669",-33.875116,146.622881,Independent
 1953,Lowes Newcastle,"Cnr Pennant St and Belford Place, NEWCASTLE NSW 2285",-32.94122,151.644032,Lowes
