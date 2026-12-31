@@ -111,7 +111,6 @@ stationcode,name,address,latitude,longitude,brand
 2425,White Cliffs Outback Store Pty Ltd,"Cnr Keraro Rd & Johnston St, WHITE CLIFFS NSW 2836",-31.0204002,143.0403618,Mobil
 2426,Tibooburra Food & Fuel,"49 Briscoe St, TIBOOBURRA NSW 2880",-29.43,142.0111,Independent
 2427,Pacific Fuel Solutions,"11 Hanlon Street, PARKES NSW 2870",-33.154183,148.159711,Mobil
-2430,Costco Marsden Park (Members only),"10 Langford Drive, MARSDEN PARK NSW 2765",-33.722985,150.840858,Costco
 2432,Guyra Fourways Service Centre,"87-89 Bradley St, GUYRA NSW 2365",-30.217283,151.672271,Liberty
 2434,Packsaddle Roadhouse,"Packsaddle Roadhouse 17242 Silver City Hwy, PACKSADDLE NSW 2880",-30.610225,141.96671,Independent
 2436,Ampol Foodary Waitara,"59-61 Pacific Highway, WAITARA NSW 2077",-33.710531,151.102447,Ampol Foodary
@@ -613,7 +612,6 @@ stationcode,name,address,latitude,longitude,brand
 18549,Shell Maroota,"1563 WISEMANS FERRY RD, MAROOTA NSW 2756",-33.47230749,150.97497716,Shell
 18551,MOBIL WEST WYALONG,"298 NEELD ST, WEST WYALONG NSW 2671",-33.92394303,147.21675075,Mobil
 18552,METRO PETROLEUM GRENFELL,"75 CAMP ST, GRENFELL NSW 2810",-33.8954685,148.1630407,Metro Fuel
-18553,Costco Lake Macquarie (Members only),"1 CRESSY RD, BOOLAROO NSW 2284",-32.9461109,151.6280542,Costco
 18554,Ampol Unanderra,"15 GLASTONBURY AV, UNANDERRA NSW 2526",-34.4587464,150.8566699,Ampol
 18555,Liberty Albert,"9, Melrose Road, Albert NSW 2873",-32.35786,147.507,Liberty
 18556,Access Fuels,"140-142 JUBILEE ST, TOWNSEND NSW 2463",-29.4668591,153.2256947,Independent
@@ -2327,7 +2325,6 @@ stationcode,name,address,latitude,longitude,brand
 1180,Independent Woodenbong,"25-27 Unumgar Street, Woodenbong NSW 2476",-28.389244,152.61192,Independent
 1181,Metro Hanwood,"48-50 Hanwood Road, Hanwood NSW 2680",-34.333404,146.039993,Metro Fuel
 1184,Freedom Fuels Kingscliff,"22-26 Pearl Street, Kingscliff NSW 2487",-28.256239,153.574718,Independent
-1185,Costco Casula (Members only),"20 Parkersfarm Place, Casula NSW 2170",-33.958521,150.880116,Costco
 1186,Speedway Meadows,"359 Elizabeth Drive, Mount Pritchard NSW 2170",-33.902104,150.896808,Speedway
 1187,Liberty Coffs Harbour,"150 Pacific Highway, COFFS HARBOUR NSW 2450",-30.291043,153.1196066,Liberty
 1189,BP Picton,"403 Argyle St, Picton NSW 2571",-34.188141,150.605093,BP
@@ -2560,7 +2557,6 @@ stationcode,name,address,latitude,longitude,brand
 1716,Metro Fuel Miranda,"220 Port Hacking Road, Miranda NSW 2228",-34.02758,151.106042,Metro Fuel
 1719,Shell Bingara,"63 Maitland Street, Bingara NSW 2404",-29.870948,150.57293,Shell
 1722,BP Kingsgrove,"152 Moorefields Road, Kingsgrove NSW 2208",-33.935501,151.086374,BP
-1729,Independent Carroll,"70 76 Breeza Street, Carroll NSW 2340",-30.985902,150.446131,Independent
 1730,Shell Delungra,"26 Inverell Street, Delungra NSW 2403",-29.652861,150.827104,Shell
 1732,Metro Fuel Berkeley Vale,"Lot 4 Tumbi Creek Rd, Berkeley Vale NSW 2261",-33.3601,151.44473,Metro Fuel
 1733,Speedway West Ryde,"899 Victoria Road, West Ryde NSW 2114",-33.81027,151.094204,Speedway
@@ -2662,6 +2658,7 @@ stationcode,name,address,latitude,longitude,brand
 1940,Lowes Hillston,"165 Cowper Street, Hillston NSW 2675",-33.490601,145.537779,Lowes
 1941,Independent Mangoplah,"Kyeamba Street, Mangoplah NSW 2652",-35.377273,147.25443,Independent
 1943,Lowes Orange(Unmanned),"76-82 PEISLEY ST, ORANGE NSW 2800",-33.2902524,149.1027211,Lowes
+1944,Lowes Tamworth,"27-29 Gunnedah Road, Tamworth NSW 2340",-31.096477,150.905833,Lowes
 1945,Lowes Armidale,"84 Marsh Street, Armidale NSW 2350",-30.512213,151.669413,Lowes
 1946,Lowes Bellata,"Newell Highway, Bellata NSW 2397",-29.917066,149.790914,Lowes
 1947,Lowes Boggabilla,"Newell Highway, BOGGABILLA NSW 2409",-28.609732,150.35286,Lowes
@@ -2787,7 +2784,6 @@ stationcode,name,address,latitude,longitude,brand
 18833,Ampol Mitchell Canberra,"GARAGE 116 LYSAGHT ST, MITCHELL ACT 2911",-35.21502444,149.13990267,Ampol
 18827,METRO FYSHWICK WHYALLA,"51 Whyalla St, Fyshwick ACT 2609",-35.3326,149.176,Metro Fuel
 18794,7-Eleven Melba,"2 Chinner Cres, Melba ACT 2615",-35.2078,149.048,7-Eleven
-18815,Costco Canberra Airport (Members Only),"39-41 Mustang Avenue, Canberra Airport ACT 2609",-35.2966,149.189,Costco
 18795,7-Eleven Phillip,"86 PARRAMATTA ST, PHILLIP ACT 2606",-35.3550614,149.0911059,7-Eleven
 18796,7-Eleven Spence,"Glassey Pl & Cnr Clarey Cres, Spence ACT 2615",-35.19471,149.0623,7-Eleven
 18797,7-Eleven Wanniassa,"76 Gartside St, Wanniassa ACT 2903",-35.4052,149.101,7-Eleven
@@ -3025,7 +3021,6 @@ stationcode,name,address,latitude,longitude,brand
 20547,Pearl Energy Wee Waa,"168 ROSE ST, WEE WAA NSW 2388",-30.22229029,149.45182715,Pearl Energy
 20548,OTR Edmondson Park,"2126 Camden Valley Wy, Edmondson Park NSW 2174",-33.9567467087592,150.872939807872,Shell
 20549,BP Kurrajong Heights,"1280 BELLS LINE OF ROAD, KURRAJONG HEIGHTS NSW 2758",-33.52896755,150.63024173,BP
-20550,Costco Auburn (Members only),"COSTCO 17-21 PARRAMATTA RD, LIDCOMBE NSW 2141",-33.84808567,151.04969476,Costco
 20551,OTR Marsden Park North,"920 RICHMOND RD, MARSDEN PARK NSW 2765",-33.71569418,150.84262517,Shell
 20552,Pearl Energy Sandy Hollow,"1612 MERRIWA RD, SANDY HOLLOW NSW 2333",-32.3344055,150.5667745,Pearl Energy
 20553,OTR Padstow,"19 DAVIES RD, PADSTOW NSW 2211",-33.94839366,151.03765966,Shell
