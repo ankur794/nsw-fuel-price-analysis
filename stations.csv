@@ -588,7 +588,6 @@ stationcode,name,address,latitude,longitude,brand
 18494,Mobil Junee,"33 SEIGNIOR ST, JUNEE NSW 2663",-34.8703048,147.582397,Mobil
 18497,Pearl Energy Mona Vale,"79 BARRENJOEY RD, MONA VALE NSW 2103",-33.67417445,151.31023529,Pearl Energy
 18500,Ampol Finley Diesel Stop,"Cnr Newell Hwy & Rice Mill Rd, Finley NSW 2713",-35.62821,145.58296,Ampol
-18504,Liberty Coonabarbran,"51 CHARLES ST, COONABARABRAN NSW 2357",-31.27159723,149.27963702,Liberty
 18506,Ampol Griffith,"2-4 MACKAY AV, GRIFFITH NSW 2680",-34.2908767,146.0630818,Ampol
 18511,METRO ROADHOUSE COOMA,"556 SNOWY MOUNTAINS HWY, DAIRYMANS PLAINS NSW 2630",-36.24036705,149.06557231,Metro Fuel
 18514,Shell Lane Cove,"254 BURNS BAY RD, LANE COVE NSW 2066",-33.8171912,151.1518756,Shell
@@ -2663,6 +2662,7 @@ stationcode,name,address,latitude,longitude,brand
 1946,Lowes Bellata,"Newell Highway, Bellata NSW 2397",-29.917066,149.790914,Lowes
 1947,Lowes Boggabilla,"Newell Highway, BOGGABILLA NSW 2409",-28.609732,150.35286,Lowes
 1949,Lowes Gunnedah,"14 Abbott Street, Gunnedah NSW 2380",-30.980506,150.254976,Lowes
+1950,Lowes Inverell,"208 Byron Street, Inverell NSW 2360",-29.770784,151.115517,Lowes
 1951,Lowes Moree,"65  Greenbah Road, Moree NSW 2400",-29.46144,149.822883,Lowes
 1952,Independent Weethalle,"47 Railway Street, Weethalle NSW 2669",-33.875116,146.622881,Independent
 1953,Lowes Newcastle,"Cnr Pennant St and Belford Place, NEWCASTLE NSW 2285",-32.94122,151.644032,Lowes
